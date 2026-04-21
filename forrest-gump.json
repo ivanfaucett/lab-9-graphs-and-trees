@@ -1,0 +1,3151 @@
+{
+  "network": {
+    "edges": [
+      {
+        "source": "OLD SHRIMPER",
+        "target": "FORREST",
+        "weight": 2
+      },
+      {
+        "source": "AGING HIPPIE",
+        "target": "FORREST",
+        "weight": 1
+      },
+      {
+        "source": "SGT SIMS",
+        "target": "DALLAS",
+        "weight": 1
+      },
+      {
+        "source": "SGT SIMS",
+        "target": "FORREST",
+        "weight": 3
+      },
+      {
+        "source": "SGT SIMS",
+        "target": "SOLDIER",
+        "weight": 1
+      },
+      {
+        "source": "SGT SIMS",
+        "target": "STRONGARM",
+        "weight": 1
+      },
+      {
+        "source": "SGT SIMS",
+        "target": "MAN",
+        "weight": 1
+      },
+      {
+        "source": "SGT SIMS",
+        "target": "BUBBA",
+        "weight": 2
+      },
+      {
+        "source": "SGT SIMS",
+        "target": "LT DAN",
+        "weight": 5
+      },
+      {
+        "source": "SGT SIMS",
+        "target": "SONG",
+        "weight": 3
+      },
+      {
+        "source": "FOOTBALL COACH",
+        "target": "OLDER BOY",
+        "weight": 1
+      },
+      {
+        "source": "FOOTBALL COACH",
+        "target": "ASSISTANT COACH",
+        "weight": 1
+      },
+      {
+        "source": "FOOTBALL COACH",
+        "target": "CHET HUNTLEY",
+        "weight": 1
+      },
+      {
+        "source": "FOOTBALL COACH",
+        "target": "FORREST",
+        "weight": 3
+      },
+      {
+        "source": "MAN #",
+        "target": "MAN #5",
+        "weight": 1
+      },
+      {
+        "source": "MAN #",
+        "target": "MEN",
+        "weight": 1
+      },
+      {
+        "source": "MAN #",
+        "target": "MAN #1",
+        "weight": 1
+      },
+      {
+        "source": "MAN #",
+        "target": "MAN #3",
+        "weight": 1
+      },
+      {
+        "source": "MAN #",
+        "target": "EMCEE",
+        "weight": 1
+      },
+      {
+        "source": "MAN #",
+        "target": "JENNY",
+        "weight": 1
+      },
+      {
+        "source": "MAN #",
+        "target": "MAN #2",
+        "weight": 1
+      },
+      {
+        "source": "MAN #",
+        "target": "FORREST",
+        "weight": 1
+      },
+      {
+        "source": "ANNOUNCER",
+        "target": "SOLDIER",
+        "weight": 1
+      },
+      {
+        "source": "ANNOUNCER",
+        "target": "LT DAN",
+        "weight": 1
+      },
+      {
+        "source": "ANNOUNCER",
+        "target": "JENNY",
+        "weight": 1
+      },
+      {
+        "source": "ANNOUNCER",
+        "target": "FORREST",
+        "weight": 2
+      },
+      {
+        "source": "EARL",
+        "target": "KATZENBACH",
+        "weight": 1
+      },
+      {
+        "source": "EARL",
+        "target": "FORREST",
+        "weight": 1
+      },
+      {
+        "source": "JENNY'S DAD",
+        "target": "JENNY",
+        "weight": 1
+      },
+      {
+        "source": "JENNY'S DAD",
+        "target": "FORREST",
+        "weight": 1
+      },
+      {
+        "source": "BUBBA",
+        "target": "DALLAS",
+        "weight": 1
+      },
+      {
+        "source": "BUBBA",
+        "target": "DRILL SERGEANT",
+        "weight": 1
+      },
+      {
+        "source": "BUBBA",
+        "target": "NIGHT",
+        "weight": 1
+      },
+      {
+        "source": "BUBBA",
+        "target": "SOLDIER",
+        "weight": 1
+      },
+      {
+        "source": "BUBBA",
+        "target": "STRONGARM",
+        "weight": 1
+      },
+      {
+        "source": "BUBBA",
+        "target": "FORREST",
+        "weight": 6
+      },
+      {
+        "source": "BUBBA",
+        "target": "ANOTHER DAY",
+        "weight": 1
+      },
+      {
+        "source": "BUBBA",
+        "target": "LT DAN",
+        "weight": 1
+      },
+      {
+        "source": "BUBBA",
+        "target": "MAN",
+        "weight": 1
+      },
+      {
+        "source": "BUBBA",
+        "target": "SONG",
+        "weight": 2
+      },
+      {
+        "source": "LENORE",
+        "target": "LT DAN",
+        "weight": 1
+      },
+      {
+        "source": "LENORE",
+        "target": "DICK CLARK",
+        "weight": 1
+      },
+      {
+        "source": "LENORE",
+        "target": "CARLA",
+        "weight": 2
+      },
+      {
+        "source": "LENORE",
+        "target": "FORREST",
+        "weight": 1
+      },
+      {
+        "source": "KATZENBACH",
+        "target": "FORREST",
+        "weight": 1
+      },
+      {
+        "source": "ERNIE",
+        "target": "FORREST JR",
+        "weight": 1
+      },
+      {
+        "source": "ERNIE",
+        "target": "LYNN MARIE",
+        "weight": 1
+      },
+      {
+        "source": "ERNIE",
+        "target": "FORREST",
+        "weight": 1
+      },
+      {
+        "source": "ERNIE",
+        "target": "JENNY",
+        "weight": 1
+      },
+      {
+        "source": "ERNIE",
+        "target": "LITTLE BOY",
+        "weight": 1
+      },
+      {
+        "source": "ERNIE",
+        "target": "BERT",
+        "weight": 1
+      },
+      {
+        "source": "MASAI",
+        "target": "JENNY",
+        "weight": 1
+      },
+      {
+        "source": "MASAI",
+        "target": "WESLEY",
+        "weight": 1
+      },
+      {
+        "source": "MASAI",
+        "target": "BLACK PANTHER",
+        "weight": 1
+      },
+      {
+        "source": "MASAI",
+        "target": "RUBEN",
+        "weight": 1
+      },
+      {
+        "source": "MASAI",
+        "target": "FORREST",
+        "weight": 1
+      },
+      {
+        "source": "DALLAS",
+        "target": "FORREST",
+        "weight": 1
+      },
+      {
+        "source": "DALLAS",
+        "target": "SOLDIER",
+        "weight": 1
+      },
+      {
+        "source": "DALLAS",
+        "target": "STRONGARM",
+        "weight": 1
+      },
+      {
+        "source": "DALLAS",
+        "target": "SONG",
+        "weight": 1
+      },
+      {
+        "source": "DALLAS",
+        "target": "LT DAN",
+        "weight": 1
+      },
+      {
+        "source": "DALLAS",
+        "target": "MAN",
+        "weight": 1
+      },
+      {
+        "source": "DRILL SERGEANT",
+        "target": "NIGHT",
+        "weight": 1
+      },
+      {
+        "source": "DRILL SERGEANT",
+        "target": "ANOTHER DAY",
+        "weight": 1
+      },
+      {
+        "source": "DRILL SERGEANT",
+        "target": "FORREST",
+        "weight": 1
+      },
+      {
+        "source": "DRILL SERGEANT",
+        "target": "SONG",
+        "weight": 1
+      },
+      {
+        "source": "MAN",
+        "target": "SOLDIER",
+        "weight": 1
+      },
+      {
+        "source": "MAN",
+        "target": "STRONGARM",
+        "weight": 1
+      },
+      {
+        "source": "MAN",
+        "target": "SONG",
+        "weight": 1
+      },
+      {
+        "source": "MAN",
+        "target": "ELDERLY WOMAN",
+        "weight": 1
+      },
+      {
+        "source": "MAN",
+        "target": "LT DAN",
+        "weight": 1
+      },
+      {
+        "source": "MAN",
+        "target": "FORREST",
+        "weight": 2
+      },
+      {
+        "source": "OLDER BOY #1",
+        "target": "OLDER BOY #2",
+        "weight": 1
+      },
+      {
+        "source": "OLDER BOY #1",
+        "target": "BOY",
+        "weight": 1
+      },
+      {
+        "source": "OLDER BOY #1",
+        "target": "JENNY",
+        "weight": 2
+      },
+      {
+        "source": "OLDER BOY #1",
+        "target": "FORREST",
+        "weight": 1
+      },
+      {
+        "source": "JOHN LENNON",
+        "target": "DICK CAVETT",
+        "weight": 1
+      },
+      {
+        "source": "JOHN LENNON",
+        "target": "BUS STOP - PRESENT - DAY",
+        "weight": 1
+      },
+      {
+        "source": "JOHN LENNON",
+        "target": "FORREST",
+        "weight": 1
+      },
+      {
+        "source": "EMCEE",
+        "target": "MAN #2",
+        "weight": 1
+      },
+      {
+        "source": "EMCEE",
+        "target": "MAN #1",
+        "weight": 1
+      },
+      {
+        "source": "EMCEE",
+        "target": "MAN #5",
+        "weight": 1
+      },
+      {
+        "source": "EMCEE",
+        "target": "MAN #3",
+        "weight": 1
+      },
+      {
+        "source": "EMCEE",
+        "target": "JENNY",
+        "weight": 1
+      },
+      {
+        "source": "EMCEE",
+        "target": "MEN",
+        "weight": 1
+      },
+      {
+        "source": "EMCEE",
+        "target": "FORREST",
+        "weight": 1
+      },
+      {
+        "source": "BOB HOPE",
+        "target": "LT DAN",
+        "weight": 1
+      },
+      {
+        "source": "BOB HOPE",
+        "target": "FORREST",
+        "weight": 1
+      },
+      {
+        "source": "NEWSCASTER",
+        "target": "FORREST",
+        "weight": 2
+      },
+      {
+        "source": "NEWSCASTER",
+        "target": "JENNY",
+        "weight": 1
+      },
+      {
+        "source": "NEWSCASTER",
+        "target": "LOUISE",
+        "weight": 1
+      },
+      {
+        "source": "NEWSCASTER",
+        "target": "YOUNG MAN",
+        "weight": 1
+      },
+      {
+        "source": "NEWSCASTER",
+        "target": "NEWSMAN",
+        "weight": 1
+      },
+      {
+        "source": "ISABEL",
+        "target": "POLICEMAN",
+        "weight": 1
+      },
+      {
+        "source": "ISABEL",
+        "target": "HILARY",
+        "weight": 1
+      },
+      {
+        "source": "ISABEL",
+        "target": "VET",
+        "weight": 1
+      },
+      {
+        "source": "ISABEL",
+        "target": "ABBIE HOFFMAN",
+        "weight": 1
+      },
+      {
+        "source": "ISABEL",
+        "target": "JENNY",
+        "weight": 1
+      },
+      {
+        "source": "ISABEL",
+        "target": "FORREST",
+        "weight": 1
+      },
+      {
+        "source": "HILARY",
+        "target": "POLICEMAN",
+        "weight": 1
+      },
+      {
+        "source": "HILARY",
+        "target": "ABBIE HOFFMAN",
+        "weight": 1
+      },
+      {
+        "source": "HILARY",
+        "target": "VET",
+        "weight": 1
+      },
+      {
+        "source": "HILARY",
+        "target": "JENNY",
+        "weight": 1
+      },
+      {
+        "source": "HILARY",
+        "target": "FORREST",
+        "weight": 1
+      },
+      {
+        "source": "BUS DRIVER",
+        "target": "MRS GUMP",
+        "weight": 1
+      },
+      {
+        "source": "BUS DRIVER",
+        "target": "FORREST",
+        "weight": 1
+      },
+      {
+        "source": "OLDER BOY #2",
+        "target": "JENNY",
+        "weight": 1
+      },
+      {
+        "source": "OLDER BOY #2",
+        "target": "FORREST",
+        "weight": 1
+      },
+      {
+        "source": "LYNN MARIE",
+        "target": "LITTLE BOY",
+        "weight": 1
+      },
+      {
+        "source": "LYNN MARIE",
+        "target": "FORREST JR",
+        "weight": 1
+      },
+      {
+        "source": "LYNN MARIE",
+        "target": "BERT",
+        "weight": 1
+      },
+      {
+        "source": "LYNN MARIE",
+        "target": "JENNY",
+        "weight": 1
+      },
+      {
+        "source": "LYNN MARIE",
+        "target": "FORREST",
+        "weight": 1
+      },
+      {
+        "source": "DEAN",
+        "target": "MRS GUMP",
+        "weight": 1
+      },
+      {
+        "source": "DEAN",
+        "target": "FORREST",
+        "weight": 1
+      },
+      {
+        "source": "OFFICER",
+        "target": "PRESIDENT NIXON",
+        "weight": 1
+      },
+      {
+        "source": "OFFICER",
+        "target": "FORREST",
+        "weight": 2
+      },
+      {
+        "source": "BERT",
+        "target": "LITTLE BOY",
+        "weight": 1
+      },
+      {
+        "source": "BERT",
+        "target": "FORREST JR",
+        "weight": 1
+      },
+      {
+        "source": "BERT",
+        "target": "FORREST",
+        "weight": 1
+      },
+      {
+        "source": "BERT",
+        "target": "JENNY",
+        "weight": 1
+      },
+      {
+        "source": "BOY #1",
+        "target": "BOY #2",
+        "weight": 2
+      },
+      {
+        "source": "BOY #1",
+        "target": "SLOW MOTION",
+        "weight": 1
+      },
+      {
+        "source": "BOY #1",
+        "target": "BOY #3",
+        "weight": 2
+      },
+      {
+        "source": "BOY #1",
+        "target": "JENNY",
+        "weight": 1
+      },
+      {
+        "source": "BOY #1",
+        "target": "FORREST",
+        "weight": 2
+      },
+      {
+        "source": "STRONGARM",
+        "target": "SOLDIER",
+        "weight": 1
+      },
+      {
+        "source": "STRONGARM",
+        "target": "SONG",
+        "weight": 1
+      },
+      {
+        "source": "STRONGARM",
+        "target": "LT DAN",
+        "weight": 1
+      },
+      {
+        "source": "STRONGARM",
+        "target": "FORREST",
+        "weight": 1
+      },
+      {
+        "source": "NIGHT",
+        "target": "ANOTHER DAY",
+        "weight": 1
+      },
+      {
+        "source": "NIGHT",
+        "target": "FORREST",
+        "weight": 1
+      },
+      {
+        "source": "NIGHT",
+        "target": "SONG",
+        "weight": 1
+      },
+      {
+        "source": "GOVERNOR WALLACE",
+        "target": "CHET HUNTLEY",
+        "weight": 1
+      },
+      {
+        "source": "GOVERNOR WALLACE",
+        "target": "NEWSMAN",
+        "weight": 1
+      },
+      {
+        "source": "BILLY",
+        "target": "BLACK WOMAN",
+        "weight": 1
+      },
+      {
+        "source": "BILLY",
+        "target": "WHITE WOMAN",
+        "weight": 1
+      },
+      {
+        "source": "BILLY",
+        "target": "JENNY",
+        "weight": 1
+      },
+      {
+        "source": "BILLY",
+        "target": "FORREST",
+        "weight": 1
+      },
+      {
+        "source": "MALE NURSE",
+        "target": "SOLDIER",
+        "weight": 1
+      },
+      {
+        "source": "MALE NURSE",
+        "target": "FORREST",
+        "weight": 1
+      },
+      {
+        "source": "MRS BLUE",
+        "target": "FORREST",
+        "weight": 2
+      },
+      {
+        "source": "REVEREND",
+        "target": "FORREST",
+        "weight": 1
+      },
+      {
+        "source": "MEN",
+        "target": "MAN #1",
+        "weight": 1
+      },
+      {
+        "source": "MEN",
+        "target": "MAN #5",
+        "weight": 1
+      },
+      {
+        "source": "MEN",
+        "target": "MAN #3",
+        "weight": 1
+      },
+      {
+        "source": "MEN",
+        "target": "JENNY",
+        "weight": 1
+      },
+      {
+        "source": "MEN",
+        "target": "MAN #2",
+        "weight": 1
+      },
+      {
+        "source": "MEN",
+        "target": "FORREST",
+        "weight": 1
+      },
+      {
+        "source": "GIRL",
+        "target": "JENNY",
+        "weight": 1
+      },
+      {
+        "source": "GIRL",
+        "target": "FORREST",
+        "weight": 1
+      },
+      {
+        "source": "BLACK WOMAN",
+        "target": "JENNY",
+        "weight": 1
+      },
+      {
+        "source": "BLACK WOMAN",
+        "target": "WHITE WOMAN",
+        "weight": 1
+      },
+      {
+        "source": "BLACK WOMAN",
+        "target": "FORREST",
+        "weight": 2
+      },
+      {
+        "source": "DICK CLARK",
+        "target": "LT DAN",
+        "weight": 1
+      },
+      {
+        "source": "DICK CLARK",
+        "target": "CARLA",
+        "weight": 1
+      },
+      {
+        "source": "DICK CLARK",
+        "target": "FORREST",
+        "weight": 2
+      },
+      {
+        "source": "MAN #1",
+        "target": "MAN #2",
+        "weight": 1
+      },
+      {
+        "source": "MAN #1",
+        "target": "MAN #5",
+        "weight": 1
+      },
+      {
+        "source": "MAN #1",
+        "target": "MAN #3",
+        "weight": 1
+      },
+      {
+        "source": "MAN #1",
+        "target": "JENNY",
+        "weight": 1
+      },
+      {
+        "source": "MAN #1",
+        "target": "FORREST",
+        "weight": 1
+      },
+      {
+        "source": "JENNY",
+        "target": "MAN #2",
+        "weight": 1
+      },
+      {
+        "source": "JENNY",
+        "target": "FORREST",
+        "weight": 17
+      },
+      {
+        "source": "JENNY",
+        "target": "DJ",
+        "weight": 1
+      },
+      {
+        "source": "JENNY",
+        "target": "ABBIE HOFFMAN",
+        "weight": 1
+      },
+      {
+        "source": "JENNY",
+        "target": "WESLEY",
+        "weight": 2
+      },
+      {
+        "source": "JENNY",
+        "target": "CAB DRIVER",
+        "weight": 1
+      },
+      {
+        "source": "JENNY",
+        "target": "BOY #3",
+        "weight": 1
+      },
+      {
+        "source": "JENNY",
+        "target": "LOUISE",
+        "weight": 1
+      },
+      {
+        "source": "JENNY",
+        "target": "MAN #5",
+        "weight": 1
+      },
+      {
+        "source": "JENNY",
+        "target": "POLICEMAN",
+        "weight": 1
+      },
+      {
+        "source": "JENNY",
+        "target": "FORREST JR",
+        "weight": 1
+      },
+      {
+        "source": "JENNY",
+        "target": "LITTLE BOY",
+        "weight": 1
+      },
+      {
+        "source": "JENNY",
+        "target": "RUBEN",
+        "weight": 1
+      },
+      {
+        "source": "JENNY",
+        "target": "SLOW MOTION",
+        "weight": 1
+      },
+      {
+        "source": "JENNY",
+        "target": "MAN #3",
+        "weight": 1
+      },
+      {
+        "source": "JENNY",
+        "target": "DRIVER",
+        "weight": 1
+      },
+      {
+        "source": "JENNY",
+        "target": "BLACK PANTHER",
+        "weight": 1
+      },
+      {
+        "source": "JENNY",
+        "target": "SUSAN",
+        "weight": 1
+      },
+      {
+        "source": "JENNY",
+        "target": "BOY #2",
+        "weight": 1
+      },
+      {
+        "source": "JENNY",
+        "target": "LT DAN",
+        "weight": 1
+      },
+      {
+        "source": "JENNY",
+        "target": "WHITE WOMAN",
+        "weight": 1
+      },
+      {
+        "source": "JENNY",
+        "target": "MINISTER",
+        "weight": 1
+      },
+      {
+        "source": "JENNY",
+        "target": "BOY",
+        "weight": 1
+      },
+      {
+        "source": "JENNY",
+        "target": "NEWSMAN",
+        "weight": 1
+      },
+      {
+        "source": "JENNY",
+        "target": "VET",
+        "weight": 1
+      },
+      {
+        "source": "JENNY",
+        "target": "YOUNG HIPPIE",
+        "weight": 1
+      },
+      {
+        "source": "NURSE",
+        "target": "FORREST",
+        "weight": 1
+      },
+      {
+        "source": "MAN #2",
+        "target": "MAN #5",
+        "weight": 1
+      },
+      {
+        "source": "MAN #2",
+        "target": "MAN #3",
+        "weight": 1
+      },
+      {
+        "source": "MAN #2",
+        "target": "FORREST",
+        "weight": 1
+      },
+      {
+        "source": "FORREST",
+        "target": "DOCTOR",
+        "weight": 1
+      },
+      {
+        "source": "FORREST",
+        "target": "ELVIS",
+        "weight": 2
+      },
+      {
+        "source": "FORREST",
+        "target": "DJ",
+        "weight": 1
+      },
+      {
+        "source": "FORREST",
+        "target": "ABBIE HOFFMAN",
+        "weight": 1
+      },
+      {
+        "source": "FORREST",
+        "target": "OLDER BOY",
+        "weight": 1
+      },
+      {
+        "source": "FORREST",
+        "target": "WESLEY",
+        "weight": 2
+      },
+      {
+        "source": "FORREST",
+        "target": "PRESIDENT JOHNSON",
+        "weight": 1
+      },
+      {
+        "source": "FORREST",
+        "target": "BOY #3",
+        "weight": 2
+      },
+      {
+        "source": "FORREST",
+        "target": "PATRONS",
+        "weight": 1
+      },
+      {
+        "source": "FORREST",
+        "target": "WHITE WOMAN",
+        "weight": 1
+      },
+      {
+        "source": "FORREST",
+        "target": "SOLDIER",
+        "weight": 2
+      },
+      {
+        "source": "FORREST",
+        "target": "SECURITY GUARD",
+        "weight": 1
+      },
+      {
+        "source": "FORREST",
+        "target": "MAN #3",
+        "weight": 1
+      },
+      {
+        "source": "FORREST",
+        "target": "PRESIDENT KENNEDY",
+        "weight": 1
+      },
+      {
+        "source": "FORREST",
+        "target": "MRS GUMP",
+        "weight": 9
+      },
+      {
+        "source": "FORREST",
+        "target": "LOUISE",
+        "weight": 2
+      },
+      {
+        "source": "FORREST",
+        "target": "CARLA",
+        "weight": 1
+      },
+      {
+        "source": "FORREST",
+        "target": "MAN #5",
+        "weight": 1
+      },
+      {
+        "source": "FORREST",
+        "target": "PRESIDENT NIXON",
+        "weight": 1
+      },
+      {
+        "source": "FORREST",
+        "target": "YOUNG MAN",
+        "weight": 1
+      },
+      {
+        "source": "FORREST",
+        "target": "POLICEMAN",
+        "weight": 1
+      },
+      {
+        "source": "FORREST",
+        "target": "REPORTER",
+        "weight": 1
+      },
+      {
+        "source": "FORREST",
+        "target": "FORREST JR",
+        "weight": 1
+      },
+      {
+        "source": "FORREST",
+        "target": "ASSISTANT COACH",
+        "weight": 1
+      },
+      {
+        "source": "FORREST",
+        "target": "LITTLE BOY",
+        "weight": 1
+      },
+      {
+        "source": "FORREST",
+        "target": "RUBEN",
+        "weight": 1
+      },
+      {
+        "source": "FORREST",
+        "target": "SONG",
+        "weight": 3
+      },
+      {
+        "source": "FORREST",
+        "target": "SLOW MOTION",
+        "weight": 1
+      },
+      {
+        "source": "FORREST",
+        "target": "DRIVER",
+        "weight": 1
+      },
+      {
+        "source": "FORREST",
+        "target": "BLACK PANTHER",
+        "weight": 1
+      },
+      {
+        "source": "FORREST",
+        "target": "DICK CAVETT",
+        "weight": 1
+      },
+      {
+        "source": "FORREST",
+        "target": "ANOTHER DAY",
+        "weight": 1
+      },
+      {
+        "source": "FORREST",
+        "target": "VET",
+        "weight": 1
+      },
+      {
+        "source": "FORREST",
+        "target": "SUSAN",
+        "weight": 1
+      },
+      {
+        "source": "FORREST",
+        "target": "PRINCIPAL",
+        "weight": 1
+      },
+      {
+        "source": "FORREST",
+        "target": "WILD-EYED MAN",
+        "weight": 1
+      },
+      {
+        "source": "FORREST",
+        "target": "ELDERLY WOMAN",
+        "weight": 4
+      },
+      {
+        "source": "FORREST",
+        "target": "BOY #2",
+        "weight": 2
+      },
+      {
+        "source": "FORREST",
+        "target": "LT DAN",
+        "weight": 9
+      },
+      {
+        "source": "FORREST",
+        "target": "ANCHORMAN",
+        "weight": 3
+      },
+      {
+        "source": "FORREST",
+        "target": "MINISTER",
+        "weight": 1
+      },
+      {
+        "source": "FORREST",
+        "target": "CHET HUNTLEY",
+        "weight": 1
+      },
+      {
+        "source": "FORREST",
+        "target": "NEWSMAN",
+        "weight": 2
+      },
+      {
+        "source": "FORREST",
+        "target": "BUS STOP - PRESENT - DAY",
+        "weight": 2
+      },
+      {
+        "source": "FORREST",
+        "target": "YOUNG HIPPIE",
+        "weight": 1
+      },
+      {
+        "source": "ELVIS",
+        "target": "MRS GUMP",
+        "weight": 1
+      },
+      {
+        "source": "ABBIE HOFFMAN",
+        "target": "POLICEMAN",
+        "weight": 1
+      },
+      {
+        "source": "ABBIE HOFFMAN",
+        "target": "VET",
+        "weight": 1
+      },
+      {
+        "source": "WESLEY",
+        "target": "BLACK PANTHER",
+        "weight": 1
+      },
+      {
+        "source": "WESLEY",
+        "target": "RUBEN",
+        "weight": 1
+      },
+      {
+        "source": "PRESIDENT JOHNSON",
+        "target": "ANCHORMAN",
+        "weight": 1
+      },
+      {
+        "source": "DOCTOR",
+        "target": "MRS GUMP",
+        "weight": 1
+      },
+      {
+        "source": "BOY #3",
+        "target": "BOY #2",
+        "weight": 2
+      },
+      {
+        "source": "BOY #3",
+        "target": "SLOW MOTION",
+        "weight": 1
+      },
+      {
+        "source": "SOLDIER",
+        "target": "SONG",
+        "weight": 1
+      },
+      {
+        "source": "SOLDIER",
+        "target": "LT DAN",
+        "weight": 1
+      },
+      {
+        "source": "MAN #3",
+        "target": "MAN #5",
+        "weight": 1
+      },
+      {
+        "source": "MRS GUMP",
+        "target": "PRINCIPAL",
+        "weight": 3
+      },
+      {
+        "source": "MRS GUMP",
+        "target": "LOUISE",
+        "weight": 1
+      },
+      {
+        "source": "MRS GUMP",
+        "target": "ANCHORMAN",
+        "weight": 1
+      },
+      {
+        "source": "LOUISE",
+        "target": "MINISTER",
+        "weight": 1
+      },
+      {
+        "source": "LOUISE",
+        "target": "LT DAN",
+        "weight": 1
+      },
+      {
+        "source": "LOUISE",
+        "target": "SUSAN",
+        "weight": 1
+      },
+      {
+        "source": "CARLA",
+        "target": "LT DAN",
+        "weight": 1
+      },
+      {
+        "source": "POLICEMAN",
+        "target": "VET",
+        "weight": 1
+      },
+      {
+        "source": "REPORTER",
+        "target": "NEWSMAN",
+        "weight": 1
+      },
+      {
+        "source": "FORREST JR",
+        "target": "LITTLE BOY",
+        "weight": 1
+      },
+      {
+        "source": "ASSISTANT COACH",
+        "target": "CHET HUNTLEY",
+        "weight": 1
+      },
+      {
+        "source": "RUBEN",
+        "target": "BLACK PANTHER",
+        "weight": 1
+      },
+      {
+        "source": "SONG",
+        "target": "ANOTHER DAY",
+        "weight": 1
+      },
+      {
+        "source": "SONG",
+        "target": "LT DAN",
+        "weight": 3
+      },
+      {
+        "source": "SLOW MOTION",
+        "target": "BOY #2",
+        "weight": 1
+      },
+      {
+        "source": "DICK CAVETT",
+        "target": "BUS STOP - PRESENT - DAY",
+        "weight": 1
+      },
+      {
+        "source": "SUSAN",
+        "target": "LT DAN",
+        "weight": 1
+      },
+      {
+        "source": "SUSAN",
+        "target": "MINISTER",
+        "weight": 1
+      },
+      {
+        "source": "MARGO",
+        "target": "LT DAN",
+        "weight": 1
+      },
+      {
+        "source": "MARGO",
+        "target": "ANCHORMAN",
+        "weight": 1
+      },
+      {
+        "source": "LT DAN",
+        "target": "ANCHORMAN",
+        "weight": 1
+      },
+      {
+        "source": "LT DAN",
+        "target": "MINISTER",
+        "weight": 1
+      }
+    ],
+    "nodes": [
+      {
+        "id": "OLD SHRIMPER",
+        "name": "OLD SHRIMPER",
+        "color": "#FFD12B",
+        "group": 2,
+        "degree": 1,
+        "pagerank": 0.0038327375313901724,
+        "object_id": "1908918",
+        "triangles": 0,
+        "eccentricity": 3.0,
+        "closeness centrality": 2.032258064516129,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "AGING HIPPIE",
+        "name": "AGING HIPPIE",
+        "color": "#FFD12B",
+        "group": 2,
+        "degree": 1,
+        "pagerank": 0.0027142411061206184,
+        "object_id": "1910034",
+        "triangles": 0,
+        "eccentricity": 3.0,
+        "closeness centrality": 2.032258064516129,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "SGT SIMS",
+        "name": "SGT SIMS",
+        "color": "#00B9DB",
+        "group": 4,
+        "degree": 8,
+        "pagerank": 0.018925619346790996,
+        "object_id": "1906597",
+        "triangles": 28,
+        "eccentricity": 3.0,
+        "closeness centrality": 1.946236559139785,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "FOOTBALL COACH",
+        "name": "FOOTBALL COACH",
+        "color": "#FFD12B",
+        "group": 2,
+        "degree": 4,
+        "pagerank": 0.009988498598098985,
+        "object_id": "1905199",
+        "triangles": 4,
+        "eccentricity": 3.0,
+        "closeness centrality": 1.989247311827957,
+        "betweenness centrality": 1.3333333333333333,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "MAN #",
+        "name": "MAN #",
+        "color": "#3E85FA",
+        "group": 1,
+        "degree": 8,
+        "pagerank": 0.010484765775444176,
+        "object_id": "1906309",
+        "triangles": 28,
+        "eccentricity": 3.0,
+        "closeness centrality": 1.935483870967742,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "ANNOUNCER",
+        "name": "ANNOUNCER",
+        "color": "#00B9DB",
+        "group": 4,
+        "degree": 4,
+        "pagerank": 0.0069630392715497435,
+        "object_id": "1905792",
+        "triangles": 5,
+        "eccentricity": 3.0,
+        "closeness centrality": 1.967741935483871,
+        "betweenness centrality": 0.9166666666666665,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "EARL",
+        "name": "EARL",
+        "color": "#FFD12B",
+        "group": 2,
+        "degree": 2,
+        "pagerank": 0.0047205120413486455,
+        "object_id": "1905327",
+        "triangles": 1,
+        "eccentricity": 3.0,
+        "closeness centrality": 2.021505376344086,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "JENNY'S DAD",
+        "name": "JENNY'S DAD",
+        "color": "#7A40BB",
+        "group": 0,
+        "degree": 2,
+        "pagerank": 0.0038011083858553066,
+        "object_id": "1904992",
+        "triangles": 1,
+        "eccentricity": 3.0,
+        "closeness centrality": 2.0,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "BUBBA",
+        "name": "BUBBA",
+        "color": "#00B9DB",
+        "group": 4,
+        "degree": 11,
+        "pagerank": 0.020868615531084347,
+        "object_id": "1906003",
+        "triangles": 37,
+        "eccentricity": 3.0,
+        "closeness centrality": 1.913978494623656,
+        "betweenness centrality": 6.75,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "LENORE",
+        "name": "LENORE",
+        "color": "#00B9DB",
+        "group": 4,
+        "degree": 4,
+        "pagerank": 0.0075181976581566445,
+        "object_id": "1908453",
+        "triangles": 6,
+        "eccentricity": 3.0,
+        "closeness centrality": 1.989247311827957,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "KATZENBACH",
+        "name": "KATZENBACH",
+        "color": "#FFD12B",
+        "group": 2,
+        "degree": 2,
+        "pagerank": 0.0047205120413486455,
+        "object_id": "1905304",
+        "triangles": 1,
+        "eccentricity": 3.0,
+        "closeness centrality": 2.021505376344086,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "ERNIE",
+        "name": "ERNIE",
+        "color": "#7A40BB",
+        "group": 0,
+        "degree": 6,
+        "pagerank": 0.008772656148980772,
+        "object_id": "1910391",
+        "triangles": 15,
+        "eccentricity": 3.0,
+        "closeness centrality": 1.956989247311828,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "MASAI",
+        "name": "MASAI",
+        "color": "#9B6FCC",
+        "group": 5,
+        "degree": 5,
+        "pagerank": 0.007575510016825713,
+        "object_id": "1907864",
+        "triangles": 10,
+        "eccentricity": 3.0,
+        "closeness centrality": 1.967741935483871,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "DALLAS",
+        "name": "DALLAS",
+        "color": "#00B9DB",
+        "group": 4,
+        "degree": 8,
+        "pagerank": 0.009711418784352966,
+        "object_id": "1907082",
+        "triangles": 28,
+        "eccentricity": 3.0,
+        "closeness centrality": 1.946236559139785,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "DRILL SERGEANT",
+        "name": "DRILL SERGEANT",
+        "color": "#00B9DB",
+        "group": 4,
+        "degree": 5,
+        "pagerank": 0.007070048128441998,
+        "object_id": "1906086",
+        "triangles": 10,
+        "eccentricity": 3.0,
+        "closeness centrality": 1.989247311827957,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "MAN",
+        "name": "MAN",
+        "color": "#00B9DB",
+        "group": 4,
+        "degree": 9,
+        "pagerank": 0.012043803781682032,
+        "object_id": "1907283",
+        "triangles": 29,
+        "eccentricity": 3.0,
+        "closeness centrality": 1.935483870967742,
+        "betweenness centrality": 3.833333333333333,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "OLDER BOY #1",
+        "name": "OLDER BOY #1",
+        "color": "#7A40BB",
+        "group": 0,
+        "degree": 4,
+        "pagerank": 0.008077951955180008,
+        "object_id": "1905084",
+        "triangles": 4,
+        "eccentricity": 3.0,
+        "closeness centrality": 1.978494623655914,
+        "betweenness centrality": 21.416666666666675,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "JOHN LENNON",
+        "name": "JOHN LENNON",
+        "color": "#FFD12B",
+        "group": 2,
+        "degree": 3,
+        "pagerank": 0.005918711650628379,
+        "object_id": "1908203",
+        "triangles": 3,
+        "eccentricity": 3.0,
+        "closeness centrality": 2.010752688172043,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "EMCEE",
+        "name": "EMCEE",
+        "color": "#3E85FA",
+        "group": 1,
+        "degree": 8,
+        "pagerank": 0.010484765775444176,
+        "object_id": "1906258",
+        "triangles": 28,
+        "eccentricity": 3.0,
+        "closeness centrality": 1.935483870967742,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "BOB HOPE",
+        "name": "BOB HOPE",
+        "color": "#00B9DB",
+        "group": 4,
+        "degree": 2,
+        "pagerank": 0.0037073118302474754,
+        "object_id": "1908340",
+        "triangles": 1,
+        "eccentricity": 3.0,
+        "closeness centrality": 2.010752688172043,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "NEWSCASTER",
+        "name": "NEWSCASTER",
+        "color": "#6EA3FB",
+        "group": 6,
+        "degree": 5,
+        "pagerank": 0.009183095355899222,
+        "object_id": "1909821",
+        "triangles": 6,
+        "eccentricity": 3.0,
+        "closeness centrality": 1.956989247311828,
+        "betweenness centrality": 3.25,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "ISABEL",
+        "name": "ISABEL",
+        "color": "#1FAA54",
+        "group": 3,
+        "degree": 6,
+        "pagerank": 0.008772656148980772,
+        "object_id": "1907575",
+        "triangles": 15,
+        "eccentricity": 3.0,
+        "closeness centrality": 1.956989247311828,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "HILARY",
+        "name": "HILARY",
+        "color": "#1FAA54",
+        "group": 3,
+        "degree": 6,
+        "pagerank": 0.008772656148980772,
+        "object_id": "1907579",
+        "triangles": 15,
+        "eccentricity": 3.0,
+        "closeness centrality": 1.956989247311828,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "BUS DRIVER",
+        "name": "BUS DRIVER",
+        "color": "#FFD12B",
+        "group": 2,
+        "degree": 2,
+        "pagerank": 0.003863745822535105,
+        "object_id": "1904610",
+        "triangles": 1,
+        "eccentricity": 3.0,
+        "closeness centrality": 2.021505376344086,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "OLDER BOY #2",
+        "name": "OLDER BOY #2",
+        "color": "#7A40BB",
+        "group": 0,
+        "degree": 3,
+        "pagerank": 0.005174416058588139,
+        "object_id": "1905107",
+        "triangles": 3,
+        "eccentricity": 3.0,
+        "closeness centrality": 1.989247311827957,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "LYNN MARIE",
+        "name": "LYNN MARIE",
+        "color": "#7A40BB",
+        "group": 0,
+        "degree": 6,
+        "pagerank": 0.008772656148980772,
+        "object_id": "1910284",
+        "triangles": 15,
+        "eccentricity": 3.0,
+        "closeness centrality": 1.956989247311828,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "DEAN",
+        "name": "DEAN",
+        "color": "#FFD12B",
+        "group": 2,
+        "degree": 2,
+        "pagerank": 0.003863745822535105,
+        "object_id": "1905913",
+        "triangles": 1,
+        "eccentricity": 3.0,
+        "closeness centrality": 2.021505376344086,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "OFFICER",
+        "name": "OFFICER",
+        "color": "#FFD12B",
+        "group": 2,
+        "degree": 2,
+        "pagerank": 0.005668983805619038,
+        "object_id": "1907476",
+        "triangles": 1,
+        "eccentricity": 3.0,
+        "closeness centrality": 2.021505376344086,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "BERT",
+        "name": "BERT",
+        "color": "#7A40BB",
+        "group": 0,
+        "degree": 6,
+        "pagerank": 0.008772656148980772,
+        "object_id": "1910388",
+        "triangles": 15,
+        "eccentricity": 3.0,
+        "closeness centrality": 1.956989247311828,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "BOY #1",
+        "name": "BOY #1",
+        "color": "#7A40BB",
+        "group": 0,
+        "degree": 5,
+        "pagerank": 0.010687332273773833,
+        "object_id": "1904638",
+        "triangles": 10,
+        "eccentricity": 3.0,
+        "closeness centrality": 1.967741935483871,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "STRONGARM",
+        "name": "STRONGARM",
+        "color": "#00B9DB",
+        "group": 4,
+        "degree": 8,
+        "pagerank": 0.009711418784352966,
+        "object_id": "1907096",
+        "triangles": 28,
+        "eccentricity": 3.0,
+        "closeness centrality": 1.946236559139785,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "NIGHT",
+        "name": "NIGHT",
+        "color": "#00B9DB",
+        "group": 4,
+        "degree": 5,
+        "pagerank": 0.007070048128441998,
+        "object_id": "1906207",
+        "triangles": 10,
+        "eccentricity": 3.0,
+        "closeness centrality": 1.989247311827957,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "GOVERNOR WALLACE",
+        "name": "GOVERNOR WALLACE",
+        "color": "#6EA3FB",
+        "group": 6,
+        "degree": 2,
+        "pagerank": 0.004651150803926914,
+        "object_id": "1905294",
+        "triangles": 0,
+        "eccentricity": 4.0,
+        "closeness centrality": 2.903225806451613,
+        "betweenness centrality": 0.5,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "BILLY",
+        "name": "BILLY",
+        "color": "#7A40BB",
+        "group": 0,
+        "degree": 4,
+        "pagerank": 0.006483829841637883,
+        "object_id": "1905535",
+        "triangles": 6,
+        "eccentricity": 3.0,
+        "closeness centrality": 1.978494623655914,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "MALE NURSE",
+        "name": "MALE NURSE",
+        "color": "#00B9DB",
+        "group": 4,
+        "degree": 2,
+        "pagerank": 0.003764604842418644,
+        "object_id": "1907326",
+        "triangles": 1,
+        "eccentricity": 3.0,
+        "closeness centrality": 2.021505376344086,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "MRS BLUE",
+        "name": "MRS BLUE",
+        "color": "#FFD12B",
+        "group": 2,
+        "degree": 1,
+        "pagerank": 0.0038327375313901724,
+        "object_id": "1908875",
+        "triangles": 0,
+        "eccentricity": 3.0,
+        "closeness centrality": 2.032258064516129,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "REVEREND",
+        "name": "REVEREND",
+        "color": "#FFD12B",
+        "group": 2,
+        "degree": 1,
+        "pagerank": 0.0027142411061206184,
+        "object_id": "1909515",
+        "triangles": 0,
+        "eccentricity": 3.0,
+        "closeness centrality": 2.032258064516129,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "MEN",
+        "name": "MEN",
+        "color": "#3E85FA",
+        "group": 1,
+        "degree": 8,
+        "pagerank": 0.010484765775444176,
+        "object_id": "1906313",
+        "triangles": 28,
+        "eccentricity": 3.0,
+        "closeness centrality": 1.935483870967742,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "GIRL",
+        "name": "GIRL",
+        "color": "#7A40BB",
+        "group": 0,
+        "degree": 2,
+        "pagerank": 0.0038011083858553066,
+        "object_id": "1904675",
+        "triangles": 1,
+        "eccentricity": 3.0,
+        "closeness centrality": 2.0,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "BLACK WOMAN",
+        "name": "BLACK WOMAN",
+        "color": "#7A40BB",
+        "group": 0,
+        "degree": 4,
+        "pagerank": 0.007675350757374083,
+        "object_id": "1904104",
+        "triangles": 6,
+        "eccentricity": 3.0,
+        "closeness centrality": 1.978494623655914,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "DICK CLARK",
+        "name": "DICK CLARK",
+        "color": "#00B9DB",
+        "group": 4,
+        "degree": 4,
+        "pagerank": 0.007381848804744397,
+        "object_id": "1908399",
+        "triangles": 6,
+        "eccentricity": 3.0,
+        "closeness centrality": 1.989247311827957,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "MAN #1",
+        "name": "MAN #1",
+        "color": "#3E85FA",
+        "group": 1,
+        "degree": 8,
+        "pagerank": 0.010484765775444176,
+        "object_id": "1906291",
+        "triangles": 28,
+        "eccentricity": 3.0,
+        "closeness centrality": 1.935483870967742,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "JENNY",
+        "name": "JENNY",
+        "color": "#7A40BB",
+        "group": 0,
+        "degree": 45,
+        "pagerank": 0.0805531386429696,
+        "object_id": "1904685",
+        "triangles": 109,
+        "eccentricity": 2.0,
+        "closeness centrality": 1.5161290322580645,
+        "betweenness centrality": 582.6166666666667,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "NURSE",
+        "name": "NURSE",
+        "color": "#FFD12B",
+        "group": 2,
+        "degree": 1,
+        "pagerank": 0.0027142411061206184,
+        "object_id": "1907510",
+        "triangles": 0,
+        "eccentricity": 3.0,
+        "closeness centrality": 2.032258064516129,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "MAN #2",
+        "name": "MAN #2",
+        "color": "#3E85FA",
+        "group": 1,
+        "degree": 8,
+        "pagerank": 0.010484765775444176,
+        "object_id": "1906294",
+        "triangles": 28,
+        "eccentricity": 3.0,
+        "closeness centrality": 1.935483870967742,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "FORREST",
+        "name": "FORREST",
+        "color": "#FFD12B",
+        "group": 2,
+        "degree": 89,
+        "pagerank": 0.20263875726478428,
+        "object_id": "1904077",
+        "triangles": 175,
+        "eccentricity": 2.0,
+        "closeness centrality": 1.043010752688172,
+        "betweenness centrality": 3453.7999999999993,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "ELVIS",
+        "name": "ELVIS",
+        "color": "#FFD12B",
+        "group": 2,
+        "degree": 2,
+        "pagerank": 0.00498224224780466,
+        "object_id": "1904484",
+        "triangles": 1,
+        "eccentricity": 3.0,
+        "closeness centrality": 2.021505376344086,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "DJ",
+        "name": "DJ",
+        "color": "#7A40BB",
+        "group": 0,
+        "degree": 2,
+        "pagerank": 0.0038011083858553066,
+        "object_id": "1905664",
+        "triangles": 1,
+        "eccentricity": 3.0,
+        "closeness centrality": 2.0,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "ABBIE HOFFMAN",
+        "name": "ABBIE HOFFMAN",
+        "color": "#1FAA54",
+        "group": 3,
+        "degree": 6,
+        "pagerank": 0.008772656148980772,
+        "object_id": "1907651",
+        "triangles": 15,
+        "eccentricity": 3.0,
+        "closeness centrality": 1.956989247311828,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "OLDER BOY",
+        "name": "OLDER BOY",
+        "color": "#FFD12B",
+        "group": 2,
+        "degree": 2,
+        "pagerank": 0.0041294250109649485,
+        "object_id": "1905178",
+        "triangles": 1,
+        "eccentricity": 3.0,
+        "closeness centrality": 2.021505376344086,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "WESLEY",
+        "name": "WESLEY",
+        "color": "#9B6FCC",
+        "group": 5,
+        "degree": 5,
+        "pagerank": 0.009870200391124719,
+        "object_id": "1907867",
+        "triangles": 10,
+        "eccentricity": 3.0,
+        "closeness centrality": 1.967741935483871,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "PRESIDENT JOHNSON",
+        "name": "PRESIDENT JOHNSON",
+        "color": "#FFD12B",
+        "group": 2,
+        "degree": 2,
+        "pagerank": 0.0039799091126828615,
+        "object_id": "1907531",
+        "triangles": 1,
+        "eccentricity": 3.0,
+        "closeness centrality": 2.010752688172043,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "CAB DRIVER",
+        "name": "CAB DRIVER",
+        "color": "#7A40BB",
+        "group": 0,
+        "degree": 1,
+        "pagerank": 0.002682611960585752,
+        "object_id": "1909780",
+        "triangles": 0,
+        "eccentricity": 3.0,
+        "closeness centrality": 2.5053763440860215,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "DOCTOR",
+        "name": "DOCTOR",
+        "color": "#FFD12B",
+        "group": 2,
+        "degree": 2,
+        "pagerank": 0.0038637458225351056,
+        "object_id": "1904138",
+        "triangles": 1,
+        "eccentricity": 3.0,
+        "closeness centrality": 2.021505376344086,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "BOY #3",
+        "name": "BOY #3",
+        "color": "#7A40BB",
+        "group": 0,
+        "degree": 5,
+        "pagerank": 0.010687332273773833,
+        "object_id": "1904649",
+        "triangles": 10,
+        "eccentricity": 3.0,
+        "closeness centrality": 1.967741935483871,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "PATRONS",
+        "name": "PATRONS",
+        "color": "#FFD12B",
+        "group": 2,
+        "degree": 1,
+        "pagerank": 0.0027142411061206184,
+        "object_id": "1908544",
+        "triangles": 0,
+        "eccentricity": 3.0,
+        "closeness centrality": 2.032258064516129,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "WHITE WOMAN",
+        "name": "WHITE WOMAN",
+        "color": "#7A40BB",
+        "group": 0,
+        "degree": 4,
+        "pagerank": 0.006483829841637883,
+        "object_id": "1905492",
+        "triangles": 6,
+        "eccentricity": 3.0,
+        "closeness centrality": 1.978494623655914,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "SOLDIER",
+        "name": "SOLDIER",
+        "color": "#00B9DB",
+        "group": 4,
+        "degree": 10,
+        "pagerank": 0.013594724716672875,
+        "object_id": "1907000",
+        "triangles": 31,
+        "eccentricity": 3.0,
+        "closeness centrality": 1.924731182795699,
+        "betweenness centrality": 6.333333333333335,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "SECURITY GUARD",
+        "name": "SECURITY GUARD",
+        "color": "#FFD12B",
+        "group": 2,
+        "degree": 1,
+        "pagerank": 0.0027142411061206184,
+        "object_id": "1908720",
+        "triangles": 0,
+        "eccentricity": 3.0,
+        "closeness centrality": 2.032258064516129,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "MAN #3",
+        "name": "MAN #3",
+        "color": "#3E85FA",
+        "group": 1,
+        "degree": 8,
+        "pagerank": 0.010484765775444176,
+        "object_id": "1906298",
+        "triangles": 28,
+        "eccentricity": 3.0,
+        "closeness centrality": 1.935483870967742,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "PRESIDENT KENNEDY",
+        "name": "PRESIDENT KENNEDY",
+        "color": "#FFD12B",
+        "group": 2,
+        "degree": 1,
+        "pagerank": 0.0027142411061206184,
+        "object_id": "1905834",
+        "triangles": 0,
+        "eccentricity": 3.0,
+        "closeness centrality": 2.032258064516129,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "MRS GUMP",
+        "name": "MRS GUMP",
+        "color": "#FFD12B",
+        "group": 2,
+        "degree": 8,
+        "pagerank": 0.02434207420499578,
+        "object_id": "1904161",
+        "triangles": 7,
+        "eccentricity": 3.0,
+        "closeness centrality": 1.946236559139785,
+        "betweenness centrality": 11.999999999999998,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "LOUISE",
+        "name": "LOUISE",
+        "color": "#6EA3FB",
+        "group": 6,
+        "degree": 7,
+        "pagerank": 0.010796985568845617,
+        "object_id": "1908844",
+        "triangles": 13,
+        "eccentricity": 3.0,
+        "closeness centrality": 1.935483870967742,
+        "betweenness centrality": 4.416666666666667,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "CARLA",
+        "name": "CARLA",
+        "color": "#00B9DB",
+        "group": 4,
+        "degree": 4,
+        "pagerank": 0.0075181976581566445,
+        "object_id": "1908456",
+        "triangles": 6,
+        "eccentricity": 3.0,
+        "closeness centrality": 1.989247311827957,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "MAN #5",
+        "name": "MAN #5",
+        "color": "#3E85FA",
+        "group": 1,
+        "degree": 8,
+        "pagerank": 0.010484765775444176,
+        "object_id": "1906326",
+        "triangles": 28,
+        "eccentricity": 3.0,
+        "closeness centrality": 1.935483870967742,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "PRESIDENT NIXON",
+        "name": "PRESIDENT NIXON",
+        "color": "#FFD12B",
+        "group": 2,
+        "degree": 2,
+        "pagerank": 0.004320446441904107,
+        "object_id": "1908697",
+        "triangles": 1,
+        "eccentricity": 3.0,
+        "closeness centrality": 2.021505376344086,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "YOUNG MAN",
+        "name": "YOUNG MAN",
+        "color": "#6EA3FB",
+        "group": 6,
+        "degree": 2,
+        "pagerank": 0.0040152474981195365,
+        "object_id": "1909981",
+        "triangles": 1,
+        "eccentricity": 3.0,
+        "closeness centrality": 2.021505376344086,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "POLICEMAN",
+        "name": "POLICEMAN",
+        "color": "#1FAA54",
+        "group": 3,
+        "degree": 6,
+        "pagerank": 0.008772656148980772,
+        "object_id": "1907750",
+        "triangles": 15,
+        "eccentricity": 3.0,
+        "closeness centrality": 1.956989247311828,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "REPORTER",
+        "name": "REPORTER",
+        "color": "#6EA3FB",
+        "group": 6,
+        "degree": 2,
+        "pagerank": 0.004124013791024924,
+        "object_id": "1909955",
+        "triangles": 1,
+        "eccentricity": 3.0,
+        "closeness centrality": 2.010752688172043,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "FORREST JR",
+        "name": "FORREST JR",
+        "color": "#7A40BB",
+        "group": 0,
+        "degree": 6,
+        "pagerank": 0.008772656148980772,
+        "object_id": "1910401",
+        "triangles": 15,
+        "eccentricity": 3.0,
+        "closeness centrality": 1.956989247311828,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "ASSISTANT COACH",
+        "name": "ASSISTANT COACH",
+        "color": "#FFD12B",
+        "group": 2,
+        "degree": 3,
+        "pagerank": 0.005775058449136493,
+        "object_id": "1905422",
+        "triangles": 3,
+        "eccentricity": 3.0,
+        "closeness centrality": 2.0,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "LITTLE BOY",
+        "name": "LITTLE BOY",
+        "color": "#7A40BB",
+        "group": 0,
+        "degree": 6,
+        "pagerank": 0.008772656148980772,
+        "object_id": "1910323",
+        "triangles": 15,
+        "eccentricity": 3.0,
+        "closeness centrality": 1.956989247311828,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "RUBEN",
+        "name": "RUBEN",
+        "color": "#9B6FCC",
+        "group": 5,
+        "degree": 5,
+        "pagerank": 0.0075755100168257115,
+        "object_id": "1907852",
+        "triangles": 10,
+        "eccentricity": 3.0,
+        "closeness centrality": 1.967741935483871,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "SONG",
+        "name": "SONG",
+        "color": "#00B9DB",
+        "group": 4,
+        "degree": 11,
+        "pagerank": 0.02048194834170405,
+        "object_id": "1906239",
+        "triangles": 37,
+        "eccentricity": 3.0,
+        "closeness centrality": 1.913978494623656,
+        "betweenness centrality": 6.75,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "SLOW MOTION",
+        "name": "SLOW MOTION",
+        "color": "#7A40BB",
+        "group": 0,
+        "degree": 5,
+        "pagerank": 0.0072078579105508325,
+        "object_id": "1904889",
+        "triangles": 10,
+        "eccentricity": 3.0,
+        "closeness centrality": 1.967741935483871,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "DRIVER",
+        "name": "DRIVER",
+        "color": "#7A40BB",
+        "group": 0,
+        "degree": 2,
+        "pagerank": 0.0038011083858553066,
+        "object_id": "1906426",
+        "triangles": 1,
+        "eccentricity": 3.0,
+        "closeness centrality": 2.0,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "BLACK PANTHER",
+        "name": "BLACK PANTHER",
+        "color": "#9B6FCC",
+        "group": 5,
+        "degree": 5,
+        "pagerank": 0.007575510016825713,
+        "object_id": "1907881",
+        "triangles": 10,
+        "eccentricity": 3.0,
+        "closeness centrality": 1.967741935483871,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "DICK CAVETT",
+        "name": "DICK CAVETT",
+        "color": "#FFD12B",
+        "group": 2,
+        "degree": 3,
+        "pagerank": 0.005918711650628379,
+        "object_id": "1908189",
+        "triangles": 3,
+        "eccentricity": 3.0,
+        "closeness centrality": 2.010752688172043,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "ANOTHER DAY",
+        "name": "ANOTHER DAY",
+        "color": "#00B9DB",
+        "group": 4,
+        "degree": 5,
+        "pagerank": 0.007070048128441999,
+        "object_id": "1906131",
+        "triangles": 10,
+        "eccentricity": 3.0,
+        "closeness centrality": 1.989247311827957,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "SUSAN",
+        "name": "SUSAN",
+        "color": "#6EA3FB",
+        "group": 6,
+        "degree": 5,
+        "pagerank": 0.007158272975062219,
+        "object_id": "1910494",
+        "triangles": 10,
+        "eccentricity": 3.0,
+        "closeness centrality": 1.956989247311828,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "PRINCIPAL",
+        "name": "PRINCIPAL",
+        "color": "#FFD12B",
+        "group": 2,
+        "degree": 2,
+        "pagerank": 0.0061627552553640795,
+        "object_id": "1904292",
+        "triangles": 1,
+        "eccentricity": 3.0,
+        "closeness centrality": 2.021505376344086,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "BUS STOP - PRESENT - DAY",
+        "name": "BUS STOP - PRESENT - DAY",
+        "color": "#FFD12B",
+        "group": 2,
+        "degree": 3,
+        "pagerank": 0.007186987517655634,
+        "object_id": "1908156",
+        "triangles": 3,
+        "eccentricity": 3.0,
+        "closeness centrality": 2.010752688172043,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "ELDERLY WOMAN",
+        "name": "ELDERLY WOMAN",
+        "color": "#00B9DB",
+        "group": 4,
+        "degree": 2,
+        "pagerank": 0.0070933169214622595,
+        "object_id": "1909281",
+        "triangles": 1,
+        "eccentricity": 3.0,
+        "closeness centrality": 2.021505376344086,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "BOY #2",
+        "name": "BOY #2",
+        "color": "#7A40BB",
+        "group": 0,
+        "degree": 5,
+        "pagerank": 0.010687332273773833,
+        "object_id": "1904641",
+        "triangles": 10,
+        "eccentricity": 3.0,
+        "closeness centrality": 1.967741935483871,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "MARGO",
+        "name": "MARGO",
+        "color": "#FFD12B",
+        "group": 2,
+        "degree": 2,
+        "pagerank": 0.0038544834115401645,
+        "object_id": "1909336",
+        "triangles": 1,
+        "eccentricity": 4.0,
+        "closeness centrality": 2.763440860215054,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "LT DAN",
+        "name": "LT DAN",
+        "color": "#00B9DB",
+        "group": 4,
+        "degree": 19,
+        "pagerank": 0.03855834510909067,
+        "object_id": "1906528",
+        "triangles": 50,
+        "eccentricity": 3.0,
+        "closeness centrality": 1.8064516129032258,
+        "betweenness centrality": 120.01666666666662,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "ANCHORMAN",
+        "name": "ANCHORMAN",
+        "color": "#FFD12B",
+        "group": 2,
+        "degree": 5,
+        "pagerank": 0.010423391123278355,
+        "object_id": "1907518",
+        "triangles": 4,
+        "eccentricity": 3.0,
+        "closeness centrality": 1.978494623655914,
+        "betweenness centrality": 32.233333333333334,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "MINISTER",
+        "name": "MINISTER",
+        "color": "#6EA3FB",
+        "group": 6,
+        "degree": 5,
+        "pagerank": 0.007158272975062217,
+        "object_id": "1910447",
+        "triangles": 10,
+        "eccentricity": 3.0,
+        "closeness centrality": 1.956989247311828,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "BOY",
+        "name": "BOY",
+        "color": "#7A40BB",
+        "group": 0,
+        "degree": 2,
+        "pagerank": 0.004055919633318585,
+        "object_id": "1905131",
+        "triangles": 1,
+        "eccentricity": 3.0,
+        "closeness centrality": 2.4946236559139785,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "CHET HUNTLEY",
+        "name": "CHET HUNTLEY",
+        "color": "#FFD12B",
+        "group": 2,
+        "degree": 4,
+        "pagerank": 0.007742973032005624,
+        "object_id": "1905279",
+        "triangles": 3,
+        "eccentricity": 3.0,
+        "closeness centrality": 1.989247311827957,
+        "betweenness centrality": 37.149999999999984,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "NEWSMAN",
+        "name": "NEWSMAN",
+        "color": "#6EA3FB",
+        "group": 6,
+        "degree": 5,
+        "pagerank": 0.00995047441928813,
+        "object_id": "1905349",
+        "triangles": 4,
+        "eccentricity": 3.0,
+        "closeness centrality": 1.956989247311828,
+        "betweenness centrality": 55.68333333333339,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "VET",
+        "name": "VET",
+        "color": "#1FAA54",
+        "group": 3,
+        "degree": 6,
+        "pagerank": 0.008772656148980772,
+        "object_id": "1907616",
+        "triangles": 15,
+        "eccentricity": 3.0,
+        "closeness centrality": 1.956989247311828,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "WILD-EYED MAN",
+        "name": "WILD-EYED MAN",
+        "color": "#FFD12B",
+        "group": 2,
+        "degree": 1,
+        "pagerank": 0.0027142411061206184,
+        "object_id": "1910087",
+        "triangles": 0,
+        "eccentricity": 3.0,
+        "closeness centrality": 2.032258064516129,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "YOUNG HIPPIE",
+        "name": "YOUNG HIPPIE",
+        "color": "#7A40BB",
+        "group": 0,
+        "degree": 2,
+        "pagerank": 0.0038011083858553066,
+        "object_id": "1908047",
+        "triangles": 1,
+        "eccentricity": 3.0,
+        "closeness centrality": 2.0,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      }
+    ],
+    "positions": [
+      {
+        "x": -57.22206,
+        "y": -46.76615,
+        "name": "OLD SHRIMPER"
+      },
+      {
+        "x": 241.71782,
+        "y": 100.13097,
+        "name": "AGING HIPPIE"
+      },
+      {
+        "x": -52.766068,
+        "y": 245.91359,
+        "name": "SGT SIMS"
+      },
+      {
+        "x": -152.48921,
+        "y": -104.128494,
+        "name": "FOOTBALL COACH"
+      },
+      {
+        "x": -319.48325,
+        "y": 27.719564,
+        "name": "MAN #"
+      },
+      {
+        "x": -110.90322,
+        "y": 100.17105,
+        "name": "ANNOUNCER"
+      },
+      {
+        "x": -22.195547,
+        "y": -305.84073,
+        "name": "EARL"
+      },
+      {
+        "x": 105.43312,
+        "y": 58.02335,
+        "name": "JENNY'S DAD"
+      },
+      {
+        "x": -101.49167,
+        "y": 210.21855,
+        "name": "BUBBA"
+      },
+      {
+        "x": 141.05095,
+        "y": 291.9659,
+        "name": "LENORE"
+      },
+      {
+        "x": -50.870262,
+        "y": -285.32983,
+        "name": "KATZENBACH"
+      },
+      {
+        "x": 279.6599,
+        "y": -81.146545,
+        "name": "ERNIE"
+      },
+      {
+        "x": 214.52902,
+        "y": -169.26848,
+        "name": "MASAI"
+      },
+      {
+        "x": -57.871944,
+        "y": 365.68164,
+        "name": "DALLAS"
+      },
+      {
+        "x": -240.5737,
+        "y": 295.10834,
+        "name": "DRILL SERGEANT"
+      },
+      {
+        "x": -32.548702,
+        "y": 302.39413,
+        "name": "MAN"
+      },
+      {
+        "x": -47.183346,
+        "y": -150.95982,
+        "name": "OLDER BOY #1"
+      },
+      {
+        "x": -277.6115,
+        "y": -82.20186,
+        "name": "JOHN LENNON"
+      },
+      {
+        "x": -359.3295,
+        "y": 64.228714,
+        "name": "EMCEE"
+      },
+      {
+        "x": -113.95419,
+        "y": 12.3987465,
+        "name": "BOB HOPE"
+      },
+      {
+        "x": 119.86982,
+        "y": -97.87165,
+        "name": "NEWSCASTER"
+      },
+      {
+        "x": 90.14671,
+        "y": -275.94412,
+        "name": "ISABEL"
+      },
+      {
+        "x": 43.344208,
+        "y": -287.65857,
+        "name": "HILARY"
+      },
+      {
+        "x": 85.29689,
+        "y": 221.10107,
+        "name": "BUS DRIVER"
+      },
+      {
+        "x": -19.660614,
+        "y": -188.12291,
+        "name": "OLDER BOY #2"
+      },
+      {
+        "x": 322.02625,
+        "y": -66.03197,
+        "name": "LYNN MARIE"
+      },
+      {
+        "x": 70.762794,
+        "y": 191.52776,
+        "name": "DEAN"
+      },
+      {
+        "x": 147.21063,
+        "y": 69.17059,
+        "name": "OFFICER"
+      },
+      {
+        "x": 331.55612,
+        "y": -110.34284,
+        "name": "BERT"
+      },
+      {
+        "x": 186.1245,
+        "y": 83.68647,
+        "name": "BOY #1"
+      },
+      {
+        "x": -121.92406,
+        "y": 345.50253,
+        "name": "STRONGARM"
+      },
+      {
+        "x": -211.61127,
+        "y": 263.50266,
+        "name": "NIGHT"
+      },
+      {
+        "x": -149.47478,
+        "y": -307.31537,
+        "name": "GOVERNOR WALLACE"
+      },
+      {
+        "x": -99.59406,
+        "y": -230.17206,
+        "name": "BILLY"
+      },
+      {
+        "x": -180.50827,
+        "y": 87.68273,
+        "name": "MALE NURSE"
+      },
+      {
+        "x": -86.54275,
+        "y": 65.80174,
+        "name": "MRS BLUE"
+      },
+      {
+        "x": 159.94836,
+        "y": -95.89518,
+        "name": "REVEREND"
+      },
+      {
+        "x": -278.99677,
+        "y": -7.728352,
+        "name": "MEN"
+      },
+      {
+        "x": -103.04017,
+        "y": -65.77156,
+        "name": "GIRL"
+      },
+      {
+        "x": -76.40356,
+        "y": -177.5602,
+        "name": "BLACK WOMAN"
+      },
+      {
+        "x": 119.762,
+        "y": 240.5919,
+        "name": "DICK CLARK"
+      },
+      {
+        "x": -367.54874,
+        "y": 5.145093,
+        "name": "MAN #1"
+      },
+      {
+        "x": 35.85774,
+        "y": -94.55962,
+        "name": "JENNY"
+      },
+      {
+        "x": 258.50592,
+        "y": 62.09534,
+        "name": "NURSE"
+      },
+      {
+        "x": -328.56003,
+        "y": -33.128174,
+        "name": "MAN #2"
+      },
+      {
+        "x": -1.8153414,
+        "y": 29.45962,
+        "name": "FORREST"
+      },
+      {
+        "x": -86.2057,
+        "y": 34.942097,
+        "name": "ELVIS"
+      },
+      {
+        "x": 181.25082,
+        "y": -73.42656,
+        "name": "DJ"
+      },
+      {
+        "x": 124.594986,
+        "y": -307.2376,
+        "name": "ABBIE HOFFMAN"
+      },
+      {
+        "x": -172.61734,
+        "y": -143.64328,
+        "name": "OLDER BOY"
+      },
+      {
+        "x": 156.76872,
+        "y": -148.40025,
+        "name": "WESLEY"
+      },
+      {
+        "x": 93.185844,
+        "y": 111.52824,
+        "name": "PRESIDENT JOHNSON"
+      },
+      {
+        "x": 200.61934,
+        "y": -265.1691,
+        "name": "CAB DRIVER"
+      },
+      {
+        "x": 118.11704,
+        "y": 146.60202,
+        "name": "DOCTOR"
+      },
+      {
+        "x": 161.87605,
+        "y": 123.4828,
+        "name": "BOY #3"
+      },
+      {
+        "x": -179.79256,
+        "y": -0.5609596,
+        "name": "PATRONS"
+      },
+      {
+        "x": -55.579475,
+        "y": -234.35075,
+        "name": "WHITE WOMAN"
+      },
+      {
+        "x": -154.04445,
+        "y": 232.27304,
+        "name": "SOLDIER"
+      },
+      {
+        "x": -219.85501,
+        "y": 171.3419,
+        "name": "SECURITY GUARD"
+      },
+      {
+        "x": -270.73724,
+        "y": 48.79036,
+        "name": "MAN #3"
+      },
+      {
+        "x": 221.64142,
+        "y": -91.80435,
+        "name": "PRESIDENT KENNEDY"
+      },
+      {
+        "x": 48.38249,
+        "y": 117.301094,
+        "name": "MRS GUMP"
+      },
+      {
+        "x": 127.295,
+        "y": 25.88457,
+        "name": "LOUISE"
+      },
+      {
+        "x": 102.57433,
+        "y": 305.2832,
+        "name": "CARLA"
+      },
+      {
+        "x": -309.86215,
+        "y": 88.37419,
+        "name": "MAN #5"
+      },
+      {
+        "x": 223.439,
+        "y": 61.453156,
+        "name": "PRESIDENT NIXON"
+      },
+      {
+        "x": 124.489044,
+        "y": -176.85678,
+        "name": "YOUNG MAN"
+      },
+      {
+        "x": 45.36415,
+        "y": -334.42548,
+        "name": "POLICEMAN"
+      },
+      {
+        "x": 188.86087,
+        "y": 17.548546,
+        "name": "REPORTER"
+      },
+      {
+        "x": 300.7883,
+        "y": -19.692541,
+        "name": "FORREST JR"
+      },
+      {
+        "x": -219.81847,
+        "y": -165.77675,
+        "name": "ASSISTANT COACH"
+      },
+      {
+        "x": 352.09894,
+        "y": -32.713604,
+        "name": "LITTLE BOY"
+      },
+      {
+        "x": 231.3042,
+        "y": -211.85564,
+        "name": "RUBEN"
+      },
+      {
+        "x": -110.18134,
+        "y": 274.36874,
+        "name": "SONG"
+      },
+      {
+        "x": 242.07657,
+        "y": 142.03111,
+        "name": "SLOW MOTION"
+      },
+      {
+        "x": -85.81522,
+        "y": -113.87631,
+        "name": "DRIVER"
+      },
+      {
+        "x": 181.58649,
+        "y": -213.30362,
+        "name": "BLACK PANTHER"
+      },
+      {
+        "x": -269.33234,
+        "y": -119.04576,
+        "name": "DICK CAVETT"
+      },
+      {
+        "x": -198.1581,
+        "y": 320.84894,
+        "name": "ANOTHER DAY"
+      },
+      {
+        "x": 135.27759,
+        "y": -17.543789,
+        "name": "SUSAN"
+      },
+      {
+        "x": 79.93796,
+        "y": 155.57542,
+        "name": "PRINCIPAL"
+      },
+      {
+        "x": -207.09973,
+        "y": -63.565063,
+        "name": "BUS STOP - PRESENT - DAY"
+      },
+      {
+        "x": -49.28968,
+        "y": 116.1077,
+        "name": "ELDERLY WOMAN"
+      },
+      {
+        "x": 199.78708,
+        "y": 121.52362,
+        "name": "BOY #2"
+      },
+      {
+        "x": -74.54805,
+        "y": 327.04807,
+        "name": "MARGO"
+      },
+      {
+        "x": -6.402921,
+        "y": 199.49263,
+        "name": "LT DAN"
+      },
+      {
+        "x": -9.313011,
+        "y": 148.08176,
+        "name": "ANCHORMAN"
+      },
+      {
+        "x": 177.739,
+        "y": -12.750344,
+        "name": "MINISTER"
+      },
+      {
+        "x": -119.82283,
+        "y": -189.04395,
+        "name": "BOY"
+      },
+      {
+        "x": -208.10492,
+        "y": -222.87604,
+        "name": "CHET HUNTLEY"
+      },
+      {
+        "x": 41.21296,
+        "y": -173.09952,
+        "name": "NEWSMAN"
+      },
+      {
+        "x": 92.410904,
+        "y": -343.45087,
+        "name": "VET"
+      },
+      {
+        "x": -70.417854,
+        "y": 284.63007,
+        "name": "WILD-EYED MAN"
+      },
+      {
+        "x": 91.56984,
+        "y": -152.10255,
+        "name": "YOUNG HIPPIE"
+      }
+    ]
+  }
+}
