@@ -1,0 +1,1806 @@
+{
+  "network": {
+    "edges": [
+      {
+        "source": "RAOUL",
+        "target": "ALBERT",
+        "weight": 1
+      },
+      {
+        "source": "RAOUL",
+        "target": "HANNA",
+        "weight": 1
+      },
+      {
+        "source": "RICHIE",
+        "target": "BOSKO",
+        "weight": 1
+      },
+      {
+        "source": "RICHIE",
+        "target": "MOTHER",
+        "weight": 1
+      },
+      {
+        "source": "RICHIE",
+        "target": "SCHWARTZ",
+        "weight": 1
+      },
+      {
+        "source": "RICHIE",
+        "target": "HANNA",
+        "weight": 1
+      },
+      {
+        "source": "COP #5",
+        "target": "FARINA",
+        "weight": 1
+      },
+      {
+        "source": "DOCTOR",
+        "target": "NEIL",
+        "weight": 1
+      },
+      {
+        "source": "DOCTOR",
+        "target": "RADIO ANNOUNCER",
+        "weight": 1
+      },
+      {
+        "source": "DOCTOR",
+        "target": "ORDERLY",
+        "weight": 1
+      },
+      {
+        "source": "DOCTOR",
+        "target": "EADY",
+        "weight": 1
+      },
+      {
+        "source": "DOCTOR",
+        "target": "HANNA",
+        "weight": 1
+      },
+      {
+        "source": "DOC",
+        "target": "DR BOB",
+        "weight": 1
+      },
+      {
+        "source": "DOC",
+        "target": "NEIL",
+        "weight": 1
+      },
+      {
+        "source": "ANITA",
+        "target": "ELAINE",
+        "weight": 1
+      },
+      {
+        "source": "ANITA",
+        "target": "CERRITO",
+        "weight": 1
+      },
+      {
+        "source": "RADIO ANNOUNCER",
+        "target": "EADY",
+        "weight": 1
+      },
+      {
+        "source": "RADIO ANNOUNCER",
+        "target": "ORDERLY",
+        "weight": 1
+      },
+      {
+        "source": "RADIO ANNOUNCER",
+        "target": "HANNA",
+        "weight": 1
+      },
+      {
+        "source": "RADIO ANNOUNCER",
+        "target": "NEIL",
+        "weight": 2
+      },
+      {
+        "source": "HEINZ",
+        "target": "DRUCKER",
+        "weight": 1
+      },
+      {
+        "source": "HEINZ",
+        "target": "BOSKO",
+        "weight": 1
+      },
+      {
+        "source": "HEINZ",
+        "target": "HANNA",
+        "weight": 1
+      },
+      {
+        "source": "CHRIS",
+        "target": "CLERK",
+        "weight": 1
+      },
+      {
+        "source": "CHRIS",
+        "target": "CHARLENE",
+        "weight": 1
+      },
+      {
+        "source": "CHRIS",
+        "target": "CERRITO",
+        "weight": 3
+      },
+      {
+        "source": "CHRIS",
+        "target": "NEIL",
+        "weight": 8
+      },
+      {
+        "source": "CHRIS",
+        "target": "MICHAEL",
+        "weight": 1
+      },
+      {
+        "source": "CHRIS",
+        "target": "NATE",
+        "weight": 1
+      },
+      {
+        "source": "CHRIS",
+        "target": "TOWNER",
+        "weight": 1
+      },
+      {
+        "source": "CHRIS",
+        "target": "FARINA",
+        "weight": 1
+      },
+      {
+        "source": "CHRIS",
+        "target": "BREEDAN",
+        "weight": 2
+      },
+      {
+        "source": "CHRIS",
+        "target": "SOLENKO",
+        "weight": 1
+      },
+      {
+        "source": "CLERK",
+        "target": "CERRITO",
+        "weight": 1
+      },
+      {
+        "source": "CHARLENE",
+        "target": "FARINA",
+        "weight": 2
+      },
+      {
+        "source": "CHARLENE",
+        "target": "NEIL",
+        "weight": 4
+      },
+      {
+        "source": "CHARLENE",
+        "target": "UNIT TWO",
+        "weight": 1
+      },
+      {
+        "source": "CHARLENE",
+        "target": "MARCIANO",
+        "weight": 3
+      },
+      {
+        "source": "CHARLENE",
+        "target": "MICHAEL",
+        "weight": 1
+      },
+      {
+        "source": "HUGH",
+        "target": "WAINGRO",
+        "weight": 1
+      },
+      {
+        "source": "HUGH",
+        "target": "VAN ZANT",
+        "weight": 1
+      },
+      {
+        "source": "HUGH",
+        "target": "NATE",
+        "weight": 1
+      },
+      {
+        "source": "ALPHONSE",
+        "target": "HANNA",
+        "weight": 1
+      },
+      {
+        "source": "LILLIAN",
+        "target": "TV ANNOUNCER",
+        "weight": 1
+      },
+      {
+        "source": "LILLIAN",
+        "target": "BARTENDER",
+        "weight": 1
+      },
+      {
+        "source": "LILLIAN",
+        "target": "WAINGRO",
+        "weight": 1
+      },
+      {
+        "source": "LILLIAN",
+        "target": "BREEDAN",
+        "weight": 2
+      },
+      {
+        "source": "CUZOMANO",
+        "target": "HANNA",
+        "weight": 1
+      },
+      {
+        "source": "TIMMONS",
+        "target": "JOHN",
+        "weight": 1
+      },
+      {
+        "source": "TIMMONS",
+        "target": "CERRITO",
+        "weight": 1
+      },
+      {
+        "source": "TIMMONS",
+        "target": "NEIL",
+        "weight": 1
+      },
+      {
+        "source": "MARCIANO",
+        "target": "UNIT TWO",
+        "weight": 1
+      },
+      {
+        "source": "MARCIANO",
+        "target": "HANNA",
+        "weight": 1
+      },
+      {
+        "source": "MARCIANO",
+        "target": "FARINA",
+        "weight": 2
+      },
+      {
+        "source": "MARCIANO",
+        "target": "SCHWARTZ",
+        "weight": 1
+      },
+      {
+        "source": "CERRITO",
+        "target": "JOHN",
+        "weight": 1
+      },
+      {
+        "source": "CERRITO",
+        "target": "NEIL",
+        "weight": 5
+      },
+      {
+        "source": "CERRITO",
+        "target": "HANNA",
+        "weight": 1
+      },
+      {
+        "source": "CERRITO",
+        "target": "BREEDAN",
+        "weight": 1
+      },
+      {
+        "source": "CERRITO",
+        "target": "CASALS",
+        "weight": 1
+      },
+      {
+        "source": "CERRITO",
+        "target": "SCHWARTZ",
+        "weight": 1
+      },
+      {
+        "source": "CERRITO",
+        "target": "ELAINE",
+        "weight": 1
+      },
+      {
+        "source": "CERRITO",
+        "target": "TOWNER",
+        "weight": 2
+      },
+      {
+        "source": "CERRITO",
+        "target": "WAINGRO",
+        "weight": 3
+      },
+      {
+        "source": "CERRITO",
+        "target": "SOLENKO",
+        "weight": 1
+      },
+      {
+        "source": "NEIL",
+        "target": "CEZAR",
+        "weight": 1
+      },
+      {
+        "source": "NEIL",
+        "target": "NATE",
+        "weight": 4
+      },
+      {
+        "source": "NEIL",
+        "target": "WAINGRO",
+        "weight": 3
+      },
+      {
+        "source": "NEIL",
+        "target": "HANNA",
+        "weight": 4
+      },
+      {
+        "source": "NEIL",
+        "target": "KELSO",
+        "weight": 2
+      },
+      {
+        "source": "NEIL",
+        "target": "VAN ZANT",
+        "weight": 3
+      },
+      {
+        "source": "NEIL",
+        "target": "MICHAEL",
+        "weight": 1
+      },
+      {
+        "source": "NEIL",
+        "target": "BREEDAN",
+        "weight": 3
+      },
+      {
+        "source": "NEIL",
+        "target": "COOK",
+        "weight": 1
+      },
+      {
+        "source": "NEIL",
+        "target": "EADY",
+        "weight": 8
+      },
+      {
+        "source": "NEIL",
+        "target": "OPERATOR",
+        "weight": 1
+      },
+      {
+        "source": "NEIL",
+        "target": "ALBERT",
+        "weight": 1
+      },
+      {
+        "source": "NEIL",
+        "target": "JOHN",
+        "weight": 1
+      },
+      {
+        "source": "NEIL",
+        "target": "DRIVER",
+        "weight": 1
+      },
+      {
+        "source": "NEIL",
+        "target": "ORDERLY",
+        "weight": 1
+      },
+      {
+        "source": "NEIL",
+        "target": "SCHWARTZ",
+        "weight": 1
+      },
+      {
+        "source": "NEIL",
+        "target": "DR BOB",
+        "weight": 1
+      },
+      {
+        "source": "NEIL",
+        "target": "GUNMAN",
+        "weight": 1
+      },
+      {
+        "source": "NEIL",
+        "target": "CASHIER",
+        "weight": 1
+      },
+      {
+        "source": "NEIL",
+        "target": "TOWNER",
+        "weight": 2
+      },
+      {
+        "source": "NEIL",
+        "target": "CASALS",
+        "weight": 1
+      },
+      {
+        "source": "NEIL",
+        "target": "SOLENKO",
+        "weight": 2
+      },
+      {
+        "source": "DESK CLERK/COP",
+        "target": "HANNA",
+        "weight": 1
+      },
+      {
+        "source": "DIETER",
+        "target": "WIDE",
+        "weight": 1
+      },
+      {
+        "source": "DIETER",
+        "target": "BOSKO",
+        "weight": 1
+      },
+      {
+        "source": "DIETER",
+        "target": "CASALS",
+        "weight": 1
+      },
+      {
+        "source": "DIETER",
+        "target": "HANNA",
+        "weight": 1
+      },
+      {
+        "source": "ALBERT",
+        "target": "CEZAR",
+        "weight": 1
+      },
+      {
+        "source": "ALBERT",
+        "target": "HANNA",
+        "weight": 2
+      },
+      {
+        "source": "TV ANNOUNCER",
+        "target": "BARTENDER",
+        "weight": 1
+      },
+      {
+        "source": "FARINA",
+        "target": "DRUCKER",
+        "weight": 1
+      },
+      {
+        "source": "FARINA",
+        "target": "UNIT TWO",
+        "weight": 1
+      },
+      {
+        "source": "FARINA",
+        "target": "HANNA",
+        "weight": 1
+      },
+      {
+        "source": "BOSKO",
+        "target": "SCHWARTZ",
+        "weight": 1
+      },
+      {
+        "source": "BOSKO",
+        "target": "DRUCKER",
+        "weight": 2
+      },
+      {
+        "source": "BOSKO",
+        "target": "NATE",
+        "weight": 1
+      },
+      {
+        "source": "BOSKO",
+        "target": "HANNA",
+        "weight": 5
+      },
+      {
+        "source": "EADY",
+        "target": "NATE",
+        "weight": 1
+      },
+      {
+        "source": "EADY",
+        "target": "ORDERLY",
+        "weight": 1
+      },
+      {
+        "source": "EADY",
+        "target": "HANNA",
+        "weight": 1
+      },
+      {
+        "source": "CEZAR",
+        "target": "HANNA",
+        "weight": 1
+      },
+      {
+        "source": "LAUREN",
+        "target": "JUSTINE",
+        "weight": 1
+      },
+      {
+        "source": "LAUREN",
+        "target": "HANNA",
+        "weight": 1
+      },
+      {
+        "source": "HANNA",
+        "target": "JACKSON",
+        "weight": 3
+      },
+      {
+        "source": "HANNA",
+        "target": "DRUCKER",
+        "weight": 5
+      },
+      {
+        "source": "HANNA",
+        "target": "RALPH",
+        "weight": 1
+      },
+      {
+        "source": "HANNA",
+        "target": "BRUCE",
+        "weight": 1
+      },
+      {
+        "source": "HANNA",
+        "target": "NATE",
+        "weight": 2
+      },
+      {
+        "source": "HANNA",
+        "target": "MOTHER",
+        "weight": 1
+      },
+      {
+        "source": "HANNA",
+        "target": "JUSTINE",
+        "weight": 3
+      },
+      {
+        "source": "HANNA",
+        "target": "OPERATOR",
+        "weight": 1
+      },
+      {
+        "source": "HANNA",
+        "target": "ORDERLY",
+        "weight": 1
+      },
+      {
+        "source": "HANNA",
+        "target": "SCHWARTZ",
+        "weight": 3
+      },
+      {
+        "source": "HANNA",
+        "target": "CASALS",
+        "weight": 3
+      },
+      {
+        "source": "WIDE",
+        "target": "CASALS",
+        "weight": 1
+      },
+      {
+        "source": "NATE",
+        "target": "VAN ZANT",
+        "weight": 1
+      },
+      {
+        "source": "DRUCKER",
+        "target": "CASALS",
+        "weight": 1
+      },
+      {
+        "source": "WAINGRO",
+        "target": "BARTENDER",
+        "weight": 1
+      },
+      {
+        "source": "WAINGRO",
+        "target": "PROSTITUTE",
+        "weight": 1
+      },
+      {
+        "source": "WAINGRO",
+        "target": "TOWNER",
+        "weight": 2
+      },
+      {
+        "source": "WAINGRO",
+        "target": "VAN ZANT",
+        "weight": 1
+      },
+      {
+        "source": "RALPH",
+        "target": "JUSTINE",
+        "weight": 1
+      },
+      {
+        "source": "BREEDAN",
+        "target": "TOWNER",
+        "weight": 1
+      },
+      {
+        "source": "BREEDAN",
+        "target": "SOLENKO",
+        "weight": 3
+      },
+      {
+        "source": "CASHIER",
+        "target": "SOLENKO",
+        "weight": 1
+      },
+      {
+        "source": "JUSTINE",
+        "target": "OPERATOR",
+        "weight": 1
+      },
+      {
+        "source": "DISPATCHER",
+        "target": "TOWNER",
+        "weight": 1
+      },
+      {
+        "source": "CASALS",
+        "target": "SCHWARTZ",
+        "weight": 1
+      },
+      {
+        "source": "VAN ZANT",
+        "target": "COOK",
+        "weight": 1
+      },
+      {
+        "source": "SOLENKO",
+        "target": "TOWNER",
+        "weight": 1
+      }
+    ],
+    "nodes": [
+      {
+        "id": "RAOUL",
+        "name": "RAOUL",
+        "color": "#3E85FA",
+        "group": 1,
+        "degree": 2,
+        "pagerank": 0.006835404769568239,
+        "object_id": "2370356",
+        "triangles": 1,
+        "eccentricity": 5.0,
+        "closeness centrality": 2.5689655172413794,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "RICHIE",
+        "name": "RICHIE",
+        "color": "#9B6FCC",
+        "group": 5,
+        "degree": 4,
+        "pagerank": 0.011325534633680759,
+        "object_id": "2370607",
+        "triangles": 4,
+        "eccentricity": 5.0,
+        "closeness centrality": 2.5344827586206895,
+        "betweenness centrality": 1.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "COP #5",
+        "name": "COP #5",
+        "color": "#00B9DB",
+        "group": 4,
+        "degree": 1,
+        "pagerank": 0.004633999888111249,
+        "object_id": "2375580",
+        "triangles": 0,
+        "eccentricity": 5.0,
+        "closeness centrality": 3.2586206896551726,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "DOCTOR",
+        "name": "DOCTOR",
+        "color": "#7A40BB",
+        "group": 0,
+        "degree": 5,
+        "pagerank": 0.012053561926883206,
+        "object_id": "2375951",
+        "triangles": 10,
+        "eccentricity": 4.0,
+        "closeness centrality": 2.1379310344827585,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "DOC",
+        "name": "DOC",
+        "color": "#7A40BB",
+        "group": 0,
+        "degree": 2,
+        "pagerank": 0.007508259267788088,
+        "object_id": "2373868",
+        "triangles": 1,
+        "eccentricity": 4.0,
+        "closeness centrality": 2.5,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "ANITA",
+        "name": "ANITA",
+        "color": "#FFD12B",
+        "group": 2,
+        "degree": 2,
+        "pagerank": 0.007645438916276915,
+        "object_id": "2368998",
+        "triangles": 1,
+        "eccentricity": 4.0,
+        "closeness centrality": 2.7758620689655173,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "RADIO ANNOUNCER",
+        "name": "RADIO ANNOUNCER",
+        "color": "#7A40BB",
+        "group": 0,
+        "degree": 5,
+        "pagerank": 0.013907427663042917,
+        "object_id": "2367990",
+        "triangles": 10,
+        "eccentricity": 4.0,
+        "closeness centrality": 2.1379310344827585,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "HEINZ",
+        "name": "HEINZ",
+        "color": "#9B6FCC",
+        "group": 5,
+        "degree": 3,
+        "pagerank": 0.008387777905532058,
+        "object_id": "2368561",
+        "triangles": 3,
+        "eccentricity": 5.0,
+        "closeness centrality": 2.5517241379310347,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "CHRIS",
+        "name": "CHRIS",
+        "color": "#FFD12B",
+        "group": 2,
+        "degree": 10,
+        "pagerank": 0.04033634992523976,
+        "object_id": "2367663",
+        "triangles": 16,
+        "eccentricity": 3.0,
+        "closeness centrality": 2.1206896551724137,
+        "betweenness centrality": 68.8468900380665,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "CLERK",
+        "name": "CLERK",
+        "color": "#FFD12B",
+        "group": 2,
+        "degree": 2,
+        "pagerank": 0.006110427310224746,
+        "object_id": "2367660",
+        "triangles": 1,
+        "eccentricity": 4.0,
+        "closeness centrality": 2.6724137931034484,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "CHARLENE",
+        "name": "CHARLENE",
+        "color": "#00B9DB",
+        "group": 4,
+        "degree": 6,
+        "pagerank": 0.02608739577012019,
+        "object_id": "2368867",
+        "triangles": 7,
+        "eccentricity": 4.0,
+        "closeness centrality": 2.310344827586207,
+        "betweenness centrality": 40.7281512605042,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "HUGH",
+        "name": "HUGH",
+        "color": "#1FAA54",
+        "group": 3,
+        "degree": 3,
+        "pagerank": 0.008424717589176223,
+        "object_id": "2369661",
+        "triangles": 2,
+        "eccentricity": 4.0,
+        "closeness centrality": 2.7586206896551726,
+        "betweenness centrality": 2.0554945054945053,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "ALPHONSE",
+        "name": "ALPHONSE",
+        "color": "#3E85FA",
+        "group": 1,
+        "degree": 1,
+        "pagerank": 0.004520245848349933,
+        "object_id": "2370305",
+        "triangles": 0,
+        "eccentricity": 5.0,
+        "closeness centrality": 2.586206896551724,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "LILLIAN",
+        "name": "LILLIAN",
+        "color": "#1FAA54",
+        "group": 3,
+        "degree": 4,
+        "pagerank": 0.014557061393676018,
+        "object_id": "2369713",
+        "triangles": 2,
+        "eccentricity": 4.0,
+        "closeness centrality": 3.0517241379310347,
+        "betweenness centrality": 41.16842814048697,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "CUZOMANO",
+        "name": "CUZOMANO",
+        "color": "#3E85FA",
+        "group": 1,
+        "degree": 1,
+        "pagerank": 0.004520245848349933,
+        "object_id": "2369799",
+        "triangles": 0,
+        "eccentricity": 5.0,
+        "closeness centrality": 2.586206896551724,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "TIMMONS",
+        "name": "TIMMONS",
+        "color": "#FFD12B",
+        "group": 2,
+        "degree": 3,
+        "pagerank": 0.008610843224972697,
+        "object_id": "2373407",
+        "triangles": 3,
+        "eccentricity": 4.0,
+        "closeness centrality": 2.4310344827586206,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "MARCIANO",
+        "name": "MARCIANO",
+        "color": "#00B9DB",
+        "group": 4,
+        "degree": 5,
+        "pagerank": 0.018572388630837367,
+        "object_id": "2370036",
+        "triangles": 5,
+        "eccentricity": 5.0,
+        "closeness centrality": 2.4310344827586206,
+        "betweenness centrality": 19.154761904761905,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "CERRITO",
+        "name": "CERRITO",
+        "color": "#FFD12B",
+        "group": 2,
+        "degree": 14,
+        "pagerank": 0.050163665123887216,
+        "object_id": "2367719",
+        "triangles": 23,
+        "eccentricity": 3.0,
+        "closeness centrality": 1.8103448275862069,
+        "betweenness centrality": 273.06185448538395,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "NEIL",
+        "name": "NEIL",
+        "color": "#7A40BB",
+        "group": 0,
+        "degree": 29,
+        "pagerank": 0.1378292558306091,
+        "object_id": "2367963",
+        "triangles": 46,
+        "eccentricity": 3.0,
+        "closeness centrality": 1.5344827586206897,
+        "betweenness centrality": 738.7874093227033,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "DESK CLERK/COP",
+        "name": "DESK CLERK/COP",
+        "color": "#3E85FA",
+        "group": 1,
+        "degree": 1,
+        "pagerank": 0.004520245848349933,
+        "object_id": "2375787",
+        "triangles": 0,
+        "eccentricity": 5.0,
+        "closeness centrality": 2.586206896551724,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "DIETER",
+        "name": "DIETER",
+        "color": "#9B6FCC",
+        "group": 5,
+        "degree": 4,
+        "pagerank": 0.011442223800248699,
+        "object_id": "2373222",
+        "triangles": 3,
+        "eccentricity": 5.0,
+        "closeness centrality": 2.5172413793103448,
+        "betweenness centrality": 12.154761904761905,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "ALBERT",
+        "name": "ALBERT",
+        "color": "#3E85FA",
+        "group": 1,
+        "degree": 4,
+        "pagerank": 0.013617970679260526,
+        "object_id": "2369425",
+        "triangles": 4,
+        "eccentricity": 4.0,
+        "closeness centrality": 2.1551724137931036,
+        "betweenness centrality": 9.449999999999996,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "TV ANNOUNCER",
+        "name": "TV ANNOUNCER",
+        "color": "#1FAA54",
+        "group": 3,
+        "degree": 2,
+        "pagerank": 0.007975574149211606,
+        "object_id": "2374044",
+        "triangles": 1,
+        "eccentricity": 5.0,
+        "closeness centrality": 4.017241379310345,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "FARINA",
+        "name": "FARINA",
+        "color": "#00B9DB",
+        "group": 4,
+        "degree": 7,
+        "pagerank": 0.02214739724967651,
+        "object_id": "2374510",
+        "triangles": 6,
+        "eccentricity": 4.0,
+        "closeness centrality": 2.2758620689655173,
+        "betweenness centrality": 86.88495295554118,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "DRIVER",
+        "name": "DRIVER",
+        "color": "#7A40BB",
+        "group": 0,
+        "degree": 1,
+        "pagerank": 0.004317355698086585,
+        "object_id": "2370752",
+        "triangles": 0,
+        "eccentricity": 4.0,
+        "closeness centrality": 2.5172413793103448,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "BOSKO",
+        "name": "BOSKO",
+        "color": "#9B6FCC",
+        "group": 5,
+        "degree": 7,
+        "pagerank": 0.027258853319620205,
+        "object_id": "2368692",
+        "triangles": 8,
+        "eccentricity": 5.0,
+        "closeness centrality": 2.413793103448276,
+        "betweenness centrality": 10.428571428571427,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "UNIT TWO",
+        "name": "UNIT TWO",
+        "color": "#00B9DB",
+        "group": 4,
+        "degree": 3,
+        "pagerank": 0.008455030856718827,
+        "object_id": "2375701",
+        "triangles": 3,
+        "eccentricity": 5.0,
+        "closeness centrality": 2.9482758620689653,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "EADY",
+        "name": "EADY",
+        "color": "#7A40BB",
+        "group": 0,
+        "degree": 6,
+        "pagerank": 0.02659738402520396,
+        "object_id": "2369085",
+        "triangles": 12,
+        "eccentricity": 4.0,
+        "closeness centrality": 2.103448275862069,
+        "betweenness centrality": 1.5999999999999999,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "CEZAR",
+        "name": "CEZAR",
+        "color": "#3E85FA",
+        "group": 1,
+        "degree": 3,
+        "pagerank": 0.008610387586298892,
+        "object_id": "2369480",
+        "triangles": 3,
+        "eccentricity": 4.0,
+        "closeness centrality": 2.1724137931034484,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "LAUREN",
+        "name": "LAUREN",
+        "color": "#3E85FA",
+        "group": 1,
+        "degree": 2,
+        "pagerank": 0.0069003854988072015,
+        "object_id": "2367793",
+        "triangles": 1,
+        "eccentricity": 5.0,
+        "closeness centrality": 2.5689655172413794,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "HANNA",
+        "name": "HANNA",
+        "color": "#3E85FA",
+        "group": 1,
+        "degree": 29,
+        "pagerank": 0.11634470837410642,
+        "object_id": "2367789",
+        "triangles": 40,
+        "eccentricity": 4.0,
+        "closeness centrality": 1.603448275862069,
+        "betweenness centrality": 725.7820925806224,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "WIDE",
+        "name": "WIDE",
+        "color": "#9B6FCC",
+        "group": 5,
+        "degree": 2,
+        "pagerank": 0.006992922361595794,
+        "object_id": "2373235",
+        "triangles": 1,
+        "eccentricity": 5.0,
+        "closeness centrality": 2.9827586206896552,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "NATE",
+        "name": "NATE",
+        "color": "#1FAA54",
+        "group": 3,
+        "degree": 7,
+        "pagerank": 0.02340898855247661,
+        "object_id": "2368445",
+        "triangles": 7,
+        "eccentricity": 4.0,
+        "closeness centrality": 2.0689655172413794,
+        "betweenness centrality": 55.59652014652015,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "JACKSON",
+        "name": "JACKSON",
+        "color": "#3E85FA",
+        "group": 1,
+        "degree": 1,
+        "pagerank": 0.008475991782337933,
+        "object_id": "2371671",
+        "triangles": 0,
+        "eccentricity": 5.0,
+        "closeness centrality": 2.586206896551724,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "DRUCKER",
+        "name": "DRUCKER",
+        "color": "#9B6FCC",
+        "group": 5,
+        "degree": 5,
+        "pagerank": 0.022780912252693252,
+        "object_id": "2368609",
+        "triangles": 5,
+        "eccentricity": 5.0,
+        "closeness centrality": 2.4310344827586206,
+        "betweenness centrality": 6.1345238095238095,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "WAINGRO",
+        "name": "WAINGRO",
+        "color": "#1FAA54",
+        "group": 3,
+        "degree": 8,
+        "pagerank": 0.031102871423874634,
+        "object_id": "2367888",
+        "triangles": 6,
+        "eccentricity": 4.0,
+        "closeness centrality": 2.2241379310344827,
+        "betweenness centrality": 182.15081160669396,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "RALPH",
+        "name": "RALPH",
+        "color": "#3E85FA",
+        "group": 1,
+        "degree": 2,
+        "pagerank": 0.0069003854988072015,
+        "object_id": "2375014",
+        "triangles": 1,
+        "eccentricity": 5.0,
+        "closeness centrality": 2.5689655172413794,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "BARTENDER",
+        "name": "BARTENDER",
+        "color": "#1FAA54",
+        "group": 3,
+        "degree": 3,
+        "pagerank": 0.010440819051130276,
+        "object_id": "2371374",
+        "triangles": 2,
+        "eccentricity": 5.0,
+        "closeness centrality": 3.1379310344827585,
+        "betweenness centrality": 17.26014328808447,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "ORDERLY",
+        "name": "ORDERLY",
+        "color": "#7A40BB",
+        "group": 0,
+        "degree": 5,
+        "pagerank": 0.012053561926883206,
+        "object_id": "2375945",
+        "triangles": 10,
+        "eccentricity": 4.0,
+        "closeness centrality": 2.1379310344827585,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "MICHAEL",
+        "name": "MICHAEL",
+        "color": "#00B9DB",
+        "group": 4,
+        "degree": 3,
+        "pagerank": 0.007879372596226146,
+        "object_id": "2371142",
+        "triangles": 3,
+        "eccentricity": 4.0,
+        "closeness centrality": 2.396551724137931,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "BREEDAN",
+        "name": "BREEDAN",
+        "color": "#FFD12B",
+        "group": 2,
+        "degree": 6,
+        "pagerank": 0.025642095078036754,
+        "object_id": "2369718",
+        "triangles": 10,
+        "eccentricity": 3.0,
+        "closeness centrality": 2.2586206896551726,
+        "betweenness centrality": 49.51585505997267,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "BRUCE",
+        "name": "BRUCE",
+        "color": "#3E85FA",
+        "group": 1,
+        "degree": 1,
+        "pagerank": 0.004520245848349933,
+        "object_id": "2371560",
+        "triangles": 0,
+        "eccentricity": 5.0,
+        "closeness centrality": 2.586206896551724,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "CASHIER",
+        "name": "CASHIER",
+        "color": "#7A40BB",
+        "group": 0,
+        "degree": 2,
+        "pagerank": 0.0061775497036321535,
+        "object_id": "2372858",
+        "triangles": 1,
+        "eccentricity": 4.0,
+        "closeness centrality": 2.5,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "MOTHER",
+        "name": "MOTHER",
+        "color": "#9B6FCC",
+        "group": 5,
+        "degree": 2,
+        "pagerank": 0.00692700420333507,
+        "object_id": "2370711",
+        "triangles": 1,
+        "eccentricity": 5.0,
+        "closeness centrality": 2.5689655172413794,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "KELSO",
+        "name": "KELSO",
+        "color": "#7A40BB",
+        "group": 0,
+        "degree": 1,
+        "pagerank": 0.006092338514817238,
+        "object_id": "2370952",
+        "triangles": 0,
+        "eccentricity": 4.0,
+        "closeness centrality": 2.5172413793103448,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "PROSTITUTE",
+        "name": "PROSTITUTE",
+        "color": "#1FAA54",
+        "group": 3,
+        "degree": 1,
+        "pagerank": 0.004576054926675011,
+        "object_id": "2371321",
+        "triangles": 0,
+        "eccentricity": 5.0,
+        "closeness centrality": 3.206896551724138,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "JUSTINE",
+        "name": "JUSTINE",
+        "color": "#3E85FA",
+        "group": 1,
+        "degree": 4,
+        "pagerank": 0.01679986279760336,
+        "object_id": "2367786",
+        "triangles": 3,
+        "eccentricity": 5.0,
+        "closeness centrality": 2.5344827586206895,
+        "betweenness centrality": 1.5,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "DISPATCHER",
+        "name": "DISPATCHER",
+        "color": "#FFD12B",
+        "group": 2,
+        "degree": 1,
+        "pagerank": 0.004504694831773762,
+        "object_id": "2368119",
+        "triangles": 0,
+        "eccentricity": 4.0,
+        "closeness centrality": 3.206896551724138,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "CASALS",
+        "name": "CASALS",
+        "color": "#9B6FCC",
+        "group": 5,
+        "degree": 7,
+        "pagerank": 0.02137514019307031,
+        "object_id": "2369165",
+        "triangles": 9,
+        "eccentricity": 4.0,
+        "closeness centrality": 2.0344827586206895,
+        "betweenness centrality": 69.22026862026864,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "JOHN",
+        "name": "JOHN",
+        "color": "#FFD12B",
+        "group": 2,
+        "degree": 3,
+        "pagerank": 0.008610843224972697,
+        "object_id": "2373307",
+        "triangles": 3,
+        "eccentricity": 4.0,
+        "closeness centrality": 2.4310344827586206,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "OPERATOR",
+        "name": "OPERATOR",
+        "color": "#3E85FA",
+        "group": 1,
+        "degree": 3,
+        "pagerank": 0.008675368315537854,
+        "object_id": "2376102",
+        "triangles": 2,
+        "eccentricity": 4.0,
+        "closeness centrality": 2.1724137931034484,
+        "betweenness centrality": 8.949999999999996,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "VAN ZANT",
+        "name": "VAN ZANT",
+        "color": "#1FAA54",
+        "group": 3,
+        "degree": 5,
+        "pagerank": 0.01679851192535716,
+        "object_id": "2369618",
+        "triangles": 5,
+        "eccentricity": 4.0,
+        "closeness centrality": 2.3448275862068964,
+        "betweenness centrality": 11.684065934065933,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "SCHWARTZ",
+        "name": "SCHWARTZ",
+        "color": "#9B6FCC",
+        "group": 5,
+        "degree": 7,
+        "pagerank": 0.02043468689265508,
+        "object_id": "2370558",
+        "triangles": 10,
+        "eccentricity": 4.0,
+        "closeness centrality": 2.0172413793103448,
+        "betweenness centrality": 34.20587157940099,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "DR BOB",
+        "name": "DR BOB",
+        "color": "#7A40BB",
+        "group": 0,
+        "degree": 2,
+        "pagerank": 0.007508259267788088,
+        "object_id": "2373879",
+        "triangles": 1,
+        "eccentricity": 4.0,
+        "closeness centrality": 2.5,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "GUNMAN",
+        "name": "GUNMAN",
+        "color": "#7A40BB",
+        "group": 0,
+        "degree": 1,
+        "pagerank": 0.004317355698086585,
+        "object_id": "2370855",
+        "triangles": 0,
+        "eccentricity": 4.0,
+        "closeness centrality": 2.5172413793103448,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "ELAINE",
+        "name": "ELAINE",
+        "color": "#FFD12B",
+        "group": 2,
+        "degree": 2,
+        "pagerank": 0.007645438916276915,
+        "object_id": "2369016",
+        "triangles": 1,
+        "eccentricity": 4.0,
+        "closeness centrality": 2.7758620689655173,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "SOLENKO",
+        "name": "SOLENKO",
+        "color": "#FFD12B",
+        "group": 2,
+        "degree": 6,
+        "pagerank": 0.019697063834518327,
+        "object_id": "2369739",
+        "triangles": 11,
+        "eccentricity": 3.0,
+        "closeness centrality": 2.293103448275862,
+        "betweenness centrality": 5.083333333333333,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "TOWNER",
+        "name": "TOWNER",
+        "color": "#FFD12B",
+        "group": 2,
+        "degree": 7,
+        "pagerank": 0.02308701565466232,
+        "object_id": "2367967",
+        "triangles": 12,
+        "eccentricity": 3.0,
+        "closeness centrality": 2.2241379310344827,
+        "betweenness centrality": 60.59523809523809,
+        "eigenvector centrality": 0
+      },
+      {
+        "id": "COOK",
+        "name": "COOK",
+        "color": "#1FAA54",
+        "group": 3,
+        "degree": 2,
+        "pagerank": 0.00635712617491044,
+        "object_id": "2370136",
+        "triangles": 1,
+        "eccentricity": 4.0,
+        "closeness centrality": 2.4827586206896552,
+        "betweenness centrality": 0.0,
+        "eigenvector centrality": 0
+      }
+    ],
+    "positions": [
+      {
+        "x": 168.31877,
+        "y": 250.46352,
+        "name": "RAOUL"
+      },
+      {
+        "x": 6.316139,
+        "y": 242.72617,
+        "name": "RICHIE"
+      },
+      {
+        "x": 326.36954,
+        "y": -75.86094,
+        "name": "COP #5"
+      },
+      {
+        "x": -101.94144,
+        "y": 67.47038,
+        "name": "DOCTOR"
+      },
+      {
+        "x": 131.17238,
+        "y": -222.50847,
+        "name": "DOC"
+      },
+      {
+        "x": -228.65343,
+        "y": -45.256847,
+        "name": "ANITA"
+      },
+      {
+        "x": -60.619728,
+        "y": 37.172558,
+        "name": "RADIO ANNOUNCER"
+      },
+      {
+        "x": 76.069435,
+        "y": 242.69043,
+        "name": "HEINZ"
+      },
+      {
+        "x": 31.286484,
+        "y": -144.59158,
+        "name": "CHRIS"
+      },
+      {
+        "x": 40.531227,
+        "y": -243.57979,
+        "name": "CLERK"
+      },
+      {
+        "x": 138.5747,
+        "y": -73.38702,
+        "name": "CHARLENE"
+      },
+      {
+        "x": -214.76555,
+        "y": -130.43396,
+        "name": "HUGH"
+      },
+      {
+        "x": 53.21354,
+        "y": 283.02725,
+        "name": "ALPHONSE"
+      },
+      {
+        "x": -91.75121,
+        "y": -347.09763,
+        "name": "LILLIAN"
+      },
+      {
+        "x": 210.7845,
+        "y": 141.3961,
+        "name": "CUZOMANO"
+      },
+      {
+        "x": -145.52663,
+        "y": -152.18001,
+        "name": "TIMMONS"
+      },
+      {
+        "x": 177.2625,
+        "y": -14.556686,
+        "name": "MARCIANO"
+      },
+      {
+        "x": -65.576294,
+        "y": -138.78499,
+        "name": "CERRITO"
+      },
+      {
+        "x": -3.2491724,
+        "y": -72.591576,
+        "name": "NEIL"
+      },
+      {
+        "x": -36.351955,
+        "y": 219.48561,
+        "name": "DESK CLERK/COP"
+      },
+      {
+        "x": -81.01995,
+        "y": 184.92688,
+        "name": "DIETER"
+      },
+      {
+        "x": 122.967,
+        "y": 196.38553,
+        "name": "ALBERT"
+      },
+      {
+        "x": -131.52397,
+        "y": -439.90787,
+        "name": "TV ANNOUNCER"
+      },
+      {
+        "x": 218.45541,
+        "y": -34.906567,
+        "name": "FARINA"
+      },
+      {
+        "x": -42.358383,
+        "y": 65.51019,
+        "name": "DRIVER"
+      },
+      {
+        "x": 21.817743,
+        "y": 176.94861,
+        "name": "BOSKO"
+      },
+      {
+        "x": 264.9876,
+        "y": -66.30989,
+        "name": "UNIT TWO"
+      },
+      {
+        "x": -9.583957,
+        "y": -2.1115284,
+        "name": "EADY"
+      },
+      {
+        "x": 77.45791,
+        "y": 192.9404,
+        "name": "CEZAR"
+      },
+      {
+        "x": 226.27982,
+        "y": 197.74124,
+        "name": "LAUREN"
+      },
+      {
+        "x": 68.68004,
+        "y": 129.79619,
+        "name": "HANNA"
+      },
+      {
+        "x": -144.04204,
+        "y": 147.24681,
+        "name": "WIDE"
+      },
+      {
+        "x": -58.394028,
+        "y": -15.333823,
+        "name": "NATE"
+      },
+      {
+        "x": 117.71489,
+        "y": 161.62784,
+        "name": "JACKSON"
+      },
+      {
+        "x": 124.00741,
+        "y": 126.798,
+        "name": "DRUCKER"
+      },
+      {
+        "x": -118.549255,
+        "y": -205.57529,
+        "name": "WAINGRO"
+      },
+      {
+        "x": 137.25278,
+        "y": 267.4857,
+        "name": "RALPH"
+      },
+      {
+        "x": -144.57932,
+        "y": -385.21588,
+        "name": "BARTENDER"
+      },
+      {
+        "x": -70.86297,
+        "y": 103.43219,
+        "name": "ORDERLY"
+      },
+      {
+        "x": 106.99179,
+        "y": -131.49788,
+        "name": "MICHAEL"
+      },
+      {
+        "x": -16.78845,
+        "y": -233.5984,
+        "name": "BREEDAN"
+      },
+      {
+        "x": 195.99376,
+        "y": 226.69499,
+        "name": "BRUCE"
+      },
+      {
+        "x": -89.661896,
+        "y": -98.35752,
+        "name": "CASHIER"
+      },
+      {
+        "x": -7.7804294,
+        "y": 291.0168,
+        "name": "MOTHER"
+      },
+      {
+        "x": -9.274049,
+        "y": -127.40224,
+        "name": "KELSO"
+      },
+      {
+        "x": -190.43785,
+        "y": -158.44247,
+        "name": "PROSTITUTE"
+      },
+      {
+        "x": 173.56444,
+        "y": 181.5405,
+        "name": "JUSTINE"
+      },
+      {
+        "x": -202.45653,
+        "y": -225.28618,
+        "name": "DISPATCHER"
+      },
+      {
+        "x": -6.315391,
+        "y": 93.09831,
+        "name": "CASALS"
+      },
+      {
+        "x": -165.26689,
+        "y": -191.37468,
+        "name": "JOHN"
+      },
+      {
+        "x": 166.17973,
+        "y": 78.39285,
+        "name": "OPERATOR"
+      },
+      {
+        "x": -134.54022,
+        "y": -86.849205,
+        "name": "VAN ZANT"
+      },
+      {
+        "x": 59.080593,
+        "y": 55.845234,
+        "name": "SCHWARTZ"
+      },
+      {
+        "x": 153.70245,
+        "y": -190.97687,
+        "name": "DR BOB"
+      },
+      {
+        "x": 86.10926,
+        "y": -185.06364,
+        "name": "GUNMAN"
+      },
+      {
+        "x": -246.80566,
+        "y": -79.85601,
+        "name": "ELAINE"
+      },
+      {
+        "x": -13.851302,
+        "y": -191.61536,
+        "name": "SOLENKO"
+      },
+      {
+        "x": -69.886635,
+        "y": -218.2474,
+        "name": "TOWNER"
+      },
+      {
+        "x": -182.4251,
+        "y": -79.13305,
+        "name": "COOK"
+      }
+    ]
+  }
+}
